@@ -1,0 +1,1051 @@
+,Accident_ID,Date,Time,City,State,Weather,Road_Type,Vehicle_Type,Cause,Severity,Casualties
+0,A0001,2024-02-05,00:25,Chennai,Tamil Nadu,Fog,Highway,Auto,Unknown,Fatal,1
+1,A0002,2024-04-02,04:16,Delhi,Delhi,Clear,Highway,Car,Low Visibility,Serious,4
+2,A0003,2024-01-11,21:20,Delhi,Delhi,Rain,Highway,Truck,Distraction,Minor,2
+3,A0004,2024-04-07,20:32,Bangalore,Karnataka,Rain,Unknown,Truck,Drunk Driving,Minor,1
+4,A0005,2024-02-20,12:50,Hyderabad,Telangana,Clear,City Road,Truck,Brake Failure,Serious,3
+5,A0006,2024-06-29,02:00,Bangalore,Karnataka,Rain,Highway,Bike,Over-speeding,Fatal,2
+6,A0007,2024-06-15,11:00,Bangalore,Karnataka,Rain,Highway,Auto,Drunk Driving,Minor,2
+7,A0008,2024-04-02,10:24,Bangalore,Karnataka,Rain,City Road,Car,Brake Failure,Minor,1
+8,A0009,2024-06-07,00:11,Delhi,Delhi,Clear,City Road,Bike,Slippery Road,Minor,2
+9,A0010,2024-04-05,13:08,Kolkata,West Bengal,Clear,City Road,Car,Slippery Road,Serious,2
+10,A0011,2024-03-28,10:17,Pune,Maharashtra,Clear,City Road,Car,Distraction,Serious,1
+11,A0012,2024-02-04,22:35,Bangalore,Karnataka,Clear,Highway,Truck,Distraction,Minor,2
+12,A0013,2024-03-01,22:46,Bangalore,Karnataka,Fog,City Road,Car,Brake Failure,Minor,1
+13,A0014,2024-01-18,23:06,Mumbai,Maharashtra,Clear,Highway,Truck,Drunk Driving,Minor,2
+14,A0015,2024-01-11,19:01,Mumbai,Maharashtra,Clear,City Road,Truck,Low Visibility,Minor,1
+15,A0016,2024-04-10,23:59,Pune,Maharashtra,Rain,Highway,Car,Over-speeding,Minor,2
+16,A0017,2024-06-28,03:03,Delhi,Delhi,Fog,Highway,Auto,Slippery Road,Minor,1
+17,A0018,2024-05-08,07:51,Delhi,Delhi,Fog,City Road,Auto,Distraction,Minor,1
+18,A0019,2024-05-24,06:53,Delhi,Delhi,Rain,Unknown,Auto,Drunk Driving,Serious,5
+19,A0020,2024-03-06,13:45,Pune,Maharashtra,Rain,City Road,Truck,Brake Failure,Serious,4
+20,A0021,2024-02-14,03:59,Mumbai,Maharashtra,Clear,Highway,Truck,Slippery Road,Minor,1
+21,A0022,2024-03-14,21:18,Chennai,Tamil Nadu,Fog,Unknown,Auto,Brake Failure,Serious,2
+22,A0023,2024-01-21,16:31,Hyderabad,Telangana,Fog,Highway,Car,Drunk Driving,Minor,2
+23,A0024,2024-02-13,16:13,Mumbai,Maharashtra,Clear,City Road,Bike,Low Visibility,Serious,3
+24,A0025,2024-03-18,06:45,Pune,Maharashtra,Clear,City Road,Auto,Distraction,Minor,1
+25,A0026,2024-06-20,03:44,Pune,Maharashtra,Rain,City Road,Auto,Drunk Driving,Minor,2
+26,A0027,2024-03-02,19:32,Hyderabad,Telangana,Fog,City Road,Car,Over-speeding,Fatal,3
+27,A0028,2024-04-08,05:58,Hyderabad,Telangana,Rain,City Road,Car,Brake Failure,Minor,2
+28,A0029,2024-01-08,23:34,Bangalore,Karnataka,Rain,Highway,Truck,Brake Failure,Minor,2
+29,A0030,2024-05-16,18:19,Bangalore,Karnataka,Fog,City Road,Bike,Brake Failure,Serious,4
+30,A0031,2024-01-23,09:37,Kolkata,West Bengal,Fog,City Road,Bike,Distraction,Serious,5
+31,A0032,2024-03-28,04:59,Kolkata,West Bengal,Fog,Highway,Car,Slippery Road,Minor,2
+32,A0033,2024-04-14,13:47,Kolkata,West Bengal,Clear,City Road,Truck,Low Visibility,Fatal,5
+33,A0034,2024-04-04,10:41,Delhi,Delhi,Fog,City Road,Auto,Slippery Road,Serious,5
+34,A0035,2024-06-25,23:36,Mumbai,Maharashtra,Rain,Unknown,Bike,Drunk Driving,Minor,1
+35,A0036,2024-02-16,17:26,Bangalore,Karnataka,Rain,Highway,Car,Over-speeding,Minor,1
+36,A0037,2024-05-18,17:42,Pune,Maharashtra,Fog,Unknown,Auto,Low Visibility,Serious,5
+37,A0038,2024-01-16,08:38,Pune,Maharashtra,Clear,Highway,Auto,Drunk Driving,Fatal,5
+38,A0039,2024-01-03,20:06,Chennai,Tamil Nadu,Clear,Highway,Car,Slippery Road,Minor,2
+39,A0040,2024-06-09,03:47,Pune,Maharashtra,Clear,Highway,Auto,Over-speeding,Minor,2
+40,A0041,2024-05-22,00:11,Hyderabad,Telangana,Fog,Highway,Car,Distraction,Minor,2
+41,A0042,2024-04-15,06:42,Delhi,Delhi,Fog,Highway,Truck,Slippery Road,Fatal,5
+42,A0043,2024-01-28,18:13,Chennai,Tamil Nadu,Fog,Highway,Bike,Slippery Road,Minor,1
+43,A0044,2024-04-01,23:29,Mumbai,Maharashtra,Fog,City Road,Bike,Over-speeding,Minor,2
+44,A0045,2024-03-27,10:40,Chennai,Tamil Nadu,Rain,Highway,Auto,Low Visibility,Serious,2
+45,A0046,2024-02-10,04:56,Mumbai,Maharashtra,Rain,City Road,Bike,Over-speeding,Minor,2
+46,A0047,2024-02-12,08:07,Delhi,Delhi,Clear,Highway,Bike,Slippery Road,Minor,1
+47,A0048,2024-06-16,15:47,Bangalore,Karnataka,Clear,Unknown,Car,Distraction,Fatal,1
+48,A0049,2024-02-25,04:39,Mumbai,Maharashtra,Clear,Highway,Bike,Distraction,Serious,1
+49,A0050,2024-02-12,03:32,Mumbai,Maharashtra,Clear,Unknown,Bike,Distraction,Minor,2
+50,A0051,2024-06-26,16:31,Kolkata,West Bengal,Rain,Highway,Car,Drunk Driving,Minor,1
+51,A0052,2024-01-27,17:23,Hyderabad,Telangana,Clear,City Road,Auto,Distraction,Serious,3
+52,A0053,2024-06-19,13:15,Delhi,Delhi,Rain,Highway,Auto,Over-speeding,Serious,3
+53,A0054,2024-06-24,00:23,Delhi,Delhi,Rain,City Road,Truck,Low Visibility,Minor,1
+54,A0055,2024-05-12,03:20,Kolkata,West Bengal,Rain,Highway,Car,Drunk Driving,Fatal,4
+55,A0056,2024-04-10,00:44,Kolkata,West Bengal,Rain,Highway,Car,Slippery Road,Serious,5
+56,A0057,2024-01-22,22:53,Bangalore,Karnataka,Rain,City Road,Car,Over-speeding,Serious,5
+57,A0058,2024-01-08,22:00,Pune,Maharashtra,Rain,Highway,Car,Drunk Driving,Minor,1
+58,A0059,2024-05-25,18:33,Chennai,Tamil Nadu,Fog,City Road,Car,Brake Failure,Fatal,4
+59,A0060,2024-06-21,10:01,Kolkata,West Bengal,Clear,Highway,Car,Drunk Driving,Minor,2
+60,A0061,2024-01-02,13:08,Pune,Maharashtra,Rain,City Road,Truck,Low Visibility,Minor,2
+61,A0062,2024-03-05,21:01,Delhi,Delhi,Rain,Highway,Auto,Over-speeding,Serious,5
+62,A0063,2024-01-19,17:41,Kolkata,West Bengal,Clear,City Road,Bike,Low Visibility,Minor,1
+63,A0064,2024-05-20,10:39,Chennai,Tamil Nadu,Clear,City Road,Car,Low Visibility,Minor,1
+64,A0065,2024-06-08,23:19,Kolkata,West Bengal,Rain,Highway,Car,Slippery Road,Minor,2
+65,A0066,2024-06-09,23:03,Mumbai,Maharashtra,Fog,City Road,Bike,Over-speeding,Serious,4
+66,A0067,2024-06-15,04:32,Hyderabad,Telangana,Clear,Highway,Bike,Drunk Driving,Minor,1
+67,A0068,2024-04-25,15:22,Hyderabad,Telangana,Fog,City Road,Bike,Distraction,Serious,1
+68,A0069,2024-06-28,04:23,Bangalore,Karnataka,Fog,City Road,Car,Slippery Road,Fatal,3
+69,A0070,2024-01-07,12:35,Kolkata,West Bengal,Fog,City Road,Auto,Drunk Driving,Minor,1
+70,A0071,2024-01-25,21:59,Chennai,Tamil Nadu,Fog,City Road,Car,Drunk Driving,Serious,3
+71,A0072,2024-04-11,03:05,Bangalore,Karnataka,Rain,Highway,Auto,Distraction,Serious,2
+72,A0073,2024-02-21,21:28,Chennai,Tamil Nadu,Fog,City Road,Auto,Slippery Road,Minor,2
+73,A0074,2024-05-25,18:33,Bangalore,Karnataka,Clear,Highway,Car,Low Visibility,Fatal,1
+74,A0075,2024-06-05,13:56,Mumbai,Maharashtra,Fog,City Road,Truck,Over-speeding,Minor,2
+75,A0076,2024-04-23,07:45,Bangalore,Karnataka,Fog,City Road,Auto,Brake Failure,Serious,2
+76,A0077,2024-05-09,21:50,Bangalore,Karnataka,Clear,Highway,Car,Drunk Driving,Fatal,1
+77,A0078,2024-04-25,13:43,Kolkata,West Bengal,Rain,City Road,Car,Slippery Road,Fatal,5
+78,A0079,2024-04-29,14:12,Pune,Maharashtra,Rain,City Road,Bike,Low Visibility,Minor,1
+79,A0080,2024-06-28,11:22,Delhi,Delhi,Fog,Highway,Bike,Distraction,Minor,1
+80,A0081,2024-04-27,02:43,Delhi,Delhi,Clear,Highway,Truck,Distraction,Minor,1
+81,A0082,2024-05-19,08:35,Chennai,Tamil Nadu,Fog,Highway,Truck,Over-speeding,Minor,1
+82,A0083,2024-02-18,21:08,Bangalore,Karnataka,Fog,Highway,Car,Distraction,Serious,2
+83,A0084,2024-06-27,10:06,Chennai,Tamil Nadu,Rain,City Road,Bike,Brake Failure,Serious,2
+84,A0085,2024-03-19,17:07,Delhi,Delhi,Clear,City Road,Truck,Distraction,Minor,2
+85,A0086,2024-01-14,08:29,Pune,Maharashtra,Fog,Highway,Car,Brake Failure,Minor,1
+86,A0087,2024-04-01,08:03,Delhi,Delhi,Rain,City Road,Auto,Slippery Road,Minor,2
+87,A0088,2024-01-27,11:00,Mumbai,Maharashtra,Rain,City Road,Auto,Low Visibility,Minor,1
+88,A0089,2024-05-05,13:54,Chennai,Tamil Nadu,Rain,City Road,Truck,Drunk Driving,Serious,1
+89,A0090,2024-05-28,18:18,Delhi,Delhi,Fog,City Road,Auto,Drunk Driving,Minor,2
+90,A0091,2024-05-27,01:51,Chennai,Tamil Nadu,Rain,City Road,Car,Low Visibility,Serious,3
+91,A0092,2024-05-29,12:06,Delhi,Delhi,Fog,Highway,Truck,Distraction,Fatal,3
+92,A0093,2024-03-09,06:25,Kolkata,West Bengal,Fog,City Road,Car,Slippery Road,Minor,2
+93,A0094,2024-06-08,15:28,Hyderabad,Telangana,Clear,Highway,Bike,Low Visibility,Minor,2
+94,A0095,2024-01-20,17:54,Pune,Maharashtra,Rain,Highway,Truck,Drunk Driving,Serious,2
+95,A0096,2024-03-31,17:36,Bangalore,Karnataka,Fog,City Road,Car,Drunk Driving,Minor,2
+96,A0097,2024-01-01,23:31,Delhi,Delhi,Rain,City Road,Bike,Brake Failure,Serious,2
+97,A0098,2024-02-11,12:18,Kolkata,West Bengal,Clear,Highway,Car,Distraction,Fatal,3
+98,A0099,2024-06-14,23:48,Delhi,Delhi,Rain,Highway,Truck,Brake Failure,Minor,1
+99,A0100,2024-01-25,14:13,Chennai,Tamil Nadu,Clear,City Road,Car,Over-speeding,Serious,3
+100,A0101,2024-05-30,15:01,Chennai,Tamil Nadu,Clear,City Road,Car,Drunk Driving,Serious,2
+101,A0102,2024-05-01,14:09,Chennai,Tamil Nadu,Fog,Highway,Car,Over-speeding,Minor,2
+102,A0103,2024-04-23,16:18,Bangalore,Karnataka,Clear,Highway,Truck,Drunk Driving,Serious,4
+103,A0104,2024-05-05,04:42,Chennai,Tamil Nadu,Clear,Highway,Car,Distraction,Minor,2
+104,A0105,2024-04-16,03:44,Kolkata,West Bengal,Fog,City Road,Auto,Brake Failure,Minor,2
+105,A0106,2024-04-30,04:30,Mumbai,Maharashtra,Rain,City Road,Truck,Drunk Driving,Minor,2
+106,A0107,2024-01-29,03:09,Mumbai,Maharashtra,Clear,Highway,Auto,Slippery Road,Serious,5
+107,A0108,2024-01-15,11:18,Pune,Maharashtra,Fog,City Road,Car,Brake Failure,Serious,1
+108,A0109,2024-01-24,02:07,Bangalore,Karnataka,Fog,Highway,Truck,Distraction,Minor,1
+109,A0110,2024-04-29,15:11,Pune,Maharashtra,Rain,City Road,Car,Slippery Road,Minor,1
+110,A0111,2024-03-13,19:12,Kolkata,West Bengal,Clear,Highway,Truck,Distraction,Minor,2
+111,A0112,2024-03-31,04:37,Delhi,Delhi,Rain,Unknown,Car,Distraction,Minor,2
+112,A0113,2024-05-23,01:46,Kolkata,West Bengal,Fog,Highway,Bike,Low Visibility,Minor,1
+113,A0114,2024-04-06,03:18,Pune,Maharashtra,Fog,Unknown,Car,Distraction,Serious,3
+114,A0115,2024-02-15,12:35,Bangalore,Karnataka,Clear,City Road,Truck,Distraction,Fatal,2
+115,A0116,2024-05-28,07:52,Kolkata,West Bengal,Clear,Highway,Auto,Distraction,Minor,1
+116,A0117,2024-03-12,13:23,Hyderabad,Telangana,Fog,Highway,Auto,Brake Failure,Minor,2
+117,A0118,2024-06-21,16:39,Pune,Maharashtra,Clear,Highway,Bike,Over-speeding,Minor,2
+118,A0119,2024-02-03,08:52,Bangalore,Karnataka,Rain,Highway,Truck,Low Visibility,Minor,1
+119,A0120,2024-01-12,04:53,Hyderabad,Telangana,Rain,Highway,Bike,Drunk Driving,Minor,2
+120,A0121,2024-01-30,09:04,Pune,Maharashtra,Clear,Highway,Bike,Over-speeding,Minor,1
+121,A0122,2024-02-19,04:22,Kolkata,West Bengal,Clear,Highway,Truck,Low Visibility,Minor,2
+122,A0123,2024-02-09,05:04,Hyderabad,Telangana,Rain,Highway,Auto,Low Visibility,Fatal,1
+123,A0124,2024-04-06,19:11,Kolkata,West Bengal,Rain,Highway,Bike,Brake Failure,Minor,1
+124,A0125,2024-05-29,12:21,Mumbai,Maharashtra,Rain,City Road,Bike,Drunk Driving,Serious,4
+125,A0126,2024-03-16,06:56,Hyderabad,Telangana,Fog,Highway,Car,Slippery Road,Serious,3
+126,A0127,2024-04-25,16:10,Pune,Maharashtra,Clear,City Road,Truck,Slippery Road,Fatal,3
+127,A0128,2024-02-07,02:45,Kolkata,West Bengal,Rain,Highway,Truck,Drunk Driving,Serious,1
+128,A0129,2024-01-03,23:00,Bangalore,Karnataka,Rain,Highway,Truck,Brake Failure,Minor,2
+129,A0130,2024-04-08,15:37,Bangalore,Karnataka,Rain,City Road,Car,Distraction,Serious,1
+130,A0131,2024-03-30,09:09,Kolkata,West Bengal,Clear,City Road,Bike,Distraction,Fatal,5
+131,A0132,2024-04-04,06:39,Pune,Maharashtra,Rain,Highway,Bike,Brake Failure,Minor,2
+132,A0133,2024-02-19,07:11,Chennai,Tamil Nadu,Rain,Unknown,Truck,Drunk Driving,Serious,1
+133,A0134,2024-01-05,00:30,Hyderabad,Telangana,Clear,Highway,Car,Drunk Driving,Fatal,5
+134,A0135,2024-05-05,01:36,Delhi,Delhi,Rain,City Road,Truck,Brake Failure,Fatal,5
+135,A0136,2024-06-12,20:59,Kolkata,West Bengal,Rain,Highway,Truck,Brake Failure,Minor,2
+136,A0137,2024-05-28,10:24,Kolkata,West Bengal,Clear,City Road,Truck,Distraction,Minor,1
+137,A0138,2024-05-29,04:20,Hyderabad,Telangana,Rain,City Road,Car,Brake Failure,Minor,2
+138,A0139,2024-06-09,21:20,Chennai,Tamil Nadu,Rain,Unknown,Car,Drunk Driving,Minor,1
+139,A0140,2024-05-03,04:16,Delhi,Delhi,Fog,Highway,Car,Distraction,Minor,1
+140,A0141,2024-05-15,23:40,Mumbai,Maharashtra,Fog,City Road,Bike,Drunk Driving,Minor,2
+141,A0142,2024-02-22,00:34,Mumbai,Maharashtra,Fog,City Road,Truck,Slippery Road,Fatal,1
+142,A0143,2024-06-13,07:52,Hyderabad,Telangana,Rain,Highway,Car,Over-speeding,Minor,2
+143,A0144,2024-03-07,14:15,Chennai,Tamil Nadu,Clear,Highway,Truck,Distraction,Minor,1
+144,A0145,2024-04-27,15:51,Pune,Maharashtra,Clear,Highway,Car,Distraction,Serious,5
+145,A0146,2024-04-02,12:48,Mumbai,Maharashtra,Rain,City Road,Bike,Unknown,Minor,1
+146,A0147,2024-06-23,12:46,Hyderabad,Telangana,Fog,City Road,Car,Slippery Road,Serious,4
+147,A0148,2024-04-06,21:42,Kolkata,West Bengal,Clear,City Road,Bike,Over-speeding,Minor,2
+148,A0149,2024-03-16,00:10,Delhi,Delhi,Clear,Highway,Auto,Slippery Road,Minor,1
+149,A0150,2024-01-15,18:05,Kolkata,West Bengal,Fog,City Road,Car,Low Visibility,Serious,2
+150,A0151,2024-02-24,22:12,Delhi,Delhi,Clear,City Road,Auto,Brake Failure,Minor,1
+151,A0152,2024-05-13,02:36,Mumbai,Maharashtra,Fog,Highway,Truck,Low Visibility,Minor,1
+152,A0153,2024-02-21,09:02,Bangalore,Karnataka,Rain,City Road,Bike,Slippery Road,Minor,2
+153,A0154,2024-05-30,22:57,Bangalore,Karnataka,Rain,Highway,Bike,Distraction,Serious,1
+154,A0155,2024-05-13,16:36,Kolkata,West Bengal,Rain,Highway,Truck,Brake Failure,Serious,4
+155,A0156,2024-01-26,01:12,Hyderabad,Telangana,Fog,Highway,Truck,Slippery Road,Minor,2
+156,A0157,2024-05-10,17:57,Mumbai,Maharashtra,Rain,Highway,Car,Drunk Driving,Minor,1
+157,A0158,2024-03-21,15:24,Bangalore,Karnataka,Fog,City Road,Bike,Brake Failure,Minor,1
+158,A0159,2024-02-22,12:07,Bangalore,Karnataka,Fog,City Road,Truck,Brake Failure,Minor,1
+159,A0160,2024-03-20,12:40,Chennai,Tamil Nadu,Fog,Highway,Car,Slippery Road,Serious,3
+160,A0161,2024-04-28,12:00,Hyderabad,Telangana,Clear,Highway,Bike,Slippery Road,Minor,2
+161,A0162,2024-02-17,02:48,Chennai,Tamil Nadu,Clear,City Road,Auto,Brake Failure,Minor,1
+162,A0163,2024-01-26,05:00,Kolkata,West Bengal,Rain,Highway,Car,Unknown,Serious,4
+163,A0164,2024-03-03,05:02,Hyderabad,Telangana,Rain,City Road,Car,Low Visibility,Serious,1
+164,A0165,2024-04-04,21:37,Chennai,Tamil Nadu,Clear,City Road,Truck,Over-speeding,Minor,1
+165,A0166,2024-05-28,12:30,Hyderabad,Telangana,Clear,City Road,Car,Brake Failure,Minor,2
+166,A0167,2024-04-04,13:37,Mumbai,Maharashtra,Rain,Highway,Bike,Over-speeding,Serious,3
+167,A0168,2024-06-18,10:41,Kolkata,West Bengal,Fog,City Road,Car,Drunk Driving,Fatal,5
+168,A0169,2024-05-27,21:37,Kolkata,West Bengal,Clear,Highway,Car,Low Visibility,Fatal,2
+169,A0170,2024-02-05,14:30,Chennai,Tamil Nadu,Rain,City Road,Car,Slippery Road,Minor,2
+170,A0171,2024-02-18,21:52,Chennai,Tamil Nadu,Clear,Highway,Bike,Brake Failure,Minor,1
+171,A0172,2024-02-06,08:22,Delhi,Delhi,Fog,Highway,Car,Low Visibility,Minor,2
+172,A0173,2024-03-22,16:04,Chennai,Tamil Nadu,Clear,City Road,Auto,Low Visibility,Minor,1
+173,A0174,2024-04-29,23:47,Chennai,Tamil Nadu,Clear,Highway,Truck,Low Visibility,Serious,3
+174,A0175,2024-02-01,15:04,Delhi,Delhi,Clear,City Road,Truck,Low Visibility,Minor,1
+175,A0176,2024-04-24,06:52,Hyderabad,Telangana,Clear,Highway,Bike,Low Visibility,Minor,1
+176,A0177,2024-01-16,00:28,Pune,Maharashtra,Fog,City Road,Auto,Drunk Driving,Serious,1
+177,A0178,2024-03-27,07:10,Delhi,Delhi,Fog,City Road,Auto,Distraction,Serious,3
+178,A0179,2024-02-04,01:23,Mumbai,Maharashtra,Clear,City Road,Truck,Distraction,Minor,1
+179,A0180,2024-05-12,06:53,Delhi,Delhi,Clear,Highway,Car,Brake Failure,Minor,2
+180,A0181,2024-03-12,06:11,Delhi,Delhi,Rain,Highway,Auto,Over-speeding,Minor,1
+181,A0182,2024-03-04,04:52,Hyderabad,Telangana,Clear,Highway,Car,Slippery Road,Fatal,5
+182,A0183,2024-06-27,02:03,Mumbai,Maharashtra,Rain,City Road,Car,Over-speeding,Minor,2
+183,A0184,2024-01-26,20:27,Mumbai,Maharashtra,Rain,Highway,Truck,Drunk Driving,Minor,1
+184,A0185,2024-03-16,06:37,Mumbai,Maharashtra,Fog,City Road,Car,Low Visibility,Minor,1
+185,A0186,2024-03-01,00:21,Delhi,Delhi,Clear,City Road,Auto,Slippery Road,Minor,1
+186,A0187,2024-06-01,07:07,Kolkata,West Bengal,Rain,Highway,Bike,Brake Failure,Minor,1
+187,A0188,2024-02-13,17:05,Kolkata,West Bengal,Clear,City Road,Bike,Slippery Road,Minor,1
+188,A0189,2024-04-05,09:53,Delhi,Delhi,Rain,Unknown,Car,Over-speeding,Minor,2
+189,A0190,2024-01-29,21:47,Delhi,Delhi,Rain,City Road,Auto,Slippery Road,Minor,1
+190,A0191,2024-05-31,15:58,Mumbai,Maharashtra,Clear,Highway,Bike,Drunk Driving,Serious,3
+191,A0192,2024-05-17,21:32,Chennai,Tamil Nadu,Rain,City Road,Truck,Slippery Road,Serious,5
+192,A0193,2024-03-29,22:09,Chennai,Tamil Nadu,Clear,Highway,Bike,Distraction,Serious,2
+193,A0194,2024-06-15,18:39,Bangalore,Karnataka,Fog,City Road,Auto,Drunk Driving,Minor,1
+194,A0195,2024-02-07,16:54,Pune,Maharashtra,Rain,Unknown,Auto,Distraction,Minor,1
+195,A0196,2024-01-07,23:04,Chennai,Tamil Nadu,Fog,City Road,Auto,Over-speeding,Serious,1
+196,A0197,2024-01-20,21:23,Mumbai,Maharashtra,Fog,Highway,Truck,Slippery Road,Minor,2
+197,A0198,2024-02-25,19:58,Delhi,Delhi,Rain,City Road,Truck,Slippery Road,Minor,1
+198,A0199,2024-06-13,19:57,Mumbai,Maharashtra,Clear,Highway,Auto,Distraction,Minor,1
+199,A0200,2024-04-28,21:25,Kolkata,West Bengal,Clear,City Road,Auto,Distraction,Fatal,2
+200,A0201,2024-05-05,14:33,Mumbai,Maharashtra,Fog,City Road,Truck,Over-speeding,Minor,2
+201,A0202,2024-04-09,16:15,Bangalore,Karnataka,Rain,City Road,Car,Brake Failure,Serious,3
+202,A0203,2024-01-12,21:51,Chennai,Tamil Nadu,Rain,Highway,Auto,Low Visibility,Fatal,2
+203,A0204,2024-01-22,21:15,Kolkata,West Bengal,Rain,City Road,Car,Slippery Road,Minor,2
+204,A0205,2024-06-09,01:26,Pune,Maharashtra,Clear,Highway,Bike,Distraction,Minor,2
+205,A0206,2024-04-22,09:33,Chennai,Tamil Nadu,Fog,City Road,Truck,Slippery Road,Serious,2
+206,A0207,2024-02-05,23:26,Kolkata,West Bengal,Fog,Highway,Auto,Brake Failure,Minor,1
+207,A0208,2024-06-01,04:22,Delhi,Delhi,Clear,Highway,Car,Over-speeding,Minor,2
+208,A0209,2024-01-13,20:06,Kolkata,West Bengal,Fog,Highway,Car,Slippery Road,Serious,2
+209,A0210,2024-05-24,09:18,Delhi,Delhi,Fog,City Road,Bike,Slippery Road,Minor,1
+210,A0211,2024-01-26,10:28,Chennai,Tamil Nadu,Clear,City Road,Car,Over-speeding,Minor,2
+211,A0212,2024-04-05,18:52,Delhi,Delhi,Rain,Highway,Truck,Drunk Driving,Serious,3
+212,A0213,2024-06-18,08:02,Chennai,Tamil Nadu,Fog,City Road,Auto,Low Visibility,Minor,1
+213,A0214,2024-03-09,17:27,Delhi,Delhi,Fog,City Road,Car,Over-speeding,Minor,2
+214,A0215,2024-03-17,10:03,Pune,Maharashtra,Fog,Highway,Truck,Slippery Road,Minor,2
+215,A0216,2024-06-28,02:15,Hyderabad,Telangana,Rain,Highway,Bike,Distraction,Fatal,3
+216,A0217,2024-03-25,09:49,Chennai,Tamil Nadu,Rain,Highway,Truck,Brake Failure,Serious,1
+217,A0218,2024-06-19,18:20,Chennai,Tamil Nadu,Rain,Highway,Truck,Over-speeding,Serious,5
+218,A0219,2024-04-13,08:53,Kolkata,West Bengal,Rain,City Road,Bike,Slippery Road,Minor,1
+219,A0220,2024-01-01,20:28,Hyderabad,Telangana,Rain,Highway,Truck,Drunk Driving,Minor,2
+220,A0221,2024-02-09,05:37,Hyderabad,Telangana,Fog,Highway,Car,Low Visibility,Fatal,4
+221,A0222,2024-02-01,06:25,Hyderabad,Telangana,Rain,City Road,Car,Distraction,Serious,2
+222,A0223,2024-05-19,21:41,Kolkata,West Bengal,Clear,City Road,Truck,Brake Failure,Minor,1
+223,A0224,2024-06-22,11:48,Pune,Maharashtra,Rain,City Road,Bike,Drunk Driving,Serious,2
+224,A0225,2024-03-05,05:00,Mumbai,Maharashtra,Rain,City Road,Car,Low Visibility,Minor,1
+225,A0226,2024-02-22,16:18,Delhi,Delhi,Clear,Unknown,Bike,Low Visibility,Minor,2
+226,A0227,2024-06-26,15:32,Delhi,Delhi,Fog,City Road,Auto,Brake Failure,Minor,2
+227,A0228,2024-01-13,06:45,Delhi,Delhi,Clear,City Road,Auto,Drunk Driving,Serious,5
+228,A0229,2024-04-26,09:36,Mumbai,Maharashtra,Rain,City Road,Bike,Unknown,Serious,1
+229,A0230,2024-05-23,23:03,Kolkata,West Bengal,Rain,City Road,Auto,Distraction,Minor,1
+230,A0231,2024-01-09,13:48,Bangalore,Karnataka,Clear,Highway,Car,Distraction,Minor,2
+231,A0232,2024-06-02,02:20,Bangalore,Karnataka,Clear,Highway,Car,Over-speeding,Fatal,4
+232,A0233,2024-05-25,17:53,Hyderabad,Telangana,Clear,Highway,Bike,Distraction,Minor,1
+233,A0234,2024-01-30,00:28,Mumbai,Maharashtra,Rain,Highway,Car,Slippery Road,Minor,2
+234,A0235,2024-03-18,13:08,Hyderabad,Telangana,Fog,Highway,Truck,Brake Failure,Serious,1
+235,A0236,2024-01-31,18:13,Kolkata,West Bengal,Clear,Highway,Auto,Drunk Driving,Serious,5
+236,A0237,2024-04-15,11:20,Delhi,Delhi,Rain,City Road,Truck,Drunk Driving,Serious,5
+237,A0238,2024-04-05,04:35,Kolkata,West Bengal,Fog,City Road,Bike,Unknown,Serious,1
+238,A0239,2024-05-13,16:18,Delhi,Delhi,Clear,City Road,Car,Distraction,Serious,4
+239,A0240,2024-06-28,14:23,Delhi,Delhi,Clear,City Road,Car,Slippery Road,Minor,2
+240,A0241,2024-04-30,20:02,Bangalore,Karnataka,Clear,City Road,Car,Unknown,Minor,2
+241,A0242,2024-02-06,11:29,Pune,Maharashtra,Fog,City Road,Auto,Brake Failure,Serious,5
+242,A0243,2024-03-08,06:49,Pune,Maharashtra,Rain,City Road,Truck,Drunk Driving,Minor,1
+243,A0244,2024-04-12,23:34,Bangalore,Karnataka,Rain,City Road,Truck,Slippery Road,Serious,3
+244,A0245,2024-05-05,14:49,Delhi,Delhi,Fog,City Road,Truck,Low Visibility,Minor,1
+245,A0246,2024-03-14,16:58,Bangalore,Karnataka,Rain,City Road,Auto,Unknown,Minor,1
+246,A0247,2024-03-02,17:46,Kolkata,West Bengal,Clear,City Road,Bike,Low Visibility,Minor,1
+247,A0248,2024-01-31,20:10,Hyderabad,Telangana,Rain,Highway,Truck,Drunk Driving,Serious,5
+248,A0249,2024-01-28,15:15,Kolkata,West Bengal,Clear,City Road,Auto,Slippery Road,Minor,2
+249,A0250,2024-03-17,06:55,Mumbai,Maharashtra,Clear,City Road,Bike,Low Visibility,Minor,1
+250,A0251,2024-04-23,15:38,Kolkata,West Bengal,Rain,City Road,Auto,Slippery Road,Minor,2
+251,A0252,2024-05-10,06:46,Hyderabad,Telangana,Clear,City Road,Car,Brake Failure,Serious,2
+252,A0253,2024-03-11,08:02,Hyderabad,Telangana,Rain,City Road,Car,Distraction,Serious,1
+253,A0254,2024-04-01,22:41,Delhi,Delhi,Rain,Highway,Car,Slippery Road,Fatal,5
+254,A0255,2024-02-13,12:55,Chennai,Tamil Nadu,Rain,City Road,Car,Over-speeding,Minor,1
+255,A0256,2024-06-10,15:22,Bangalore,Karnataka,Clear,Highway,Bike,Brake Failure,Serious,3
+256,A0257,2024-03-05,07:37,Kolkata,West Bengal,Fog,Highway,Auto,Low Visibility,Serious,4
+257,A0258,2024-03-17,22:09,Kolkata,West Bengal,Rain,City Road,Truck,Over-speeding,Serious,3
+258,A0259,2024-02-15,23:43,Mumbai,Maharashtra,Clear,City Road,Car,Brake Failure,Minor,1
+259,A0260,2024-04-01,11:46,Mumbai,Maharashtra,Fog,Unknown,Car,Unknown,Minor,2
+260,A0261,2024-03-23,19:17,Mumbai,Maharashtra,Clear,Highway,Bike,Slippery Road,Minor,2
+261,A0262,2024-02-20,19:14,Chennai,Tamil Nadu,Clear,City Road,Truck,Slippery Road,Minor,2
+262,A0263,2024-02-28,22:30,Bangalore,Karnataka,Clear,Highway,Bike,Drunk Driving,Serious,5
+263,A0264,2024-05-23,07:55,Pune,Maharashtra,Fog,Highway,Auto,Brake Failure,Minor,1
+264,A0265,2024-03-31,07:33,Delhi,Delhi,Rain,City Road,Truck,Unknown,Minor,2
+265,A0266,2024-05-19,23:23,Pune,Maharashtra,Clear,Highway,Car,Over-speeding,Minor,1
+266,A0267,2024-02-04,20:59,Delhi,Delhi,Clear,City Road,Bike,Distraction,Fatal,5
+267,A0268,2024-01-09,18:28,Kolkata,West Bengal,Fog,City Road,Bike,Slippery Road,Minor,2
+268,A0269,2024-03-21,06:16,Kolkata,West Bengal,Rain,Highway,Auto,Brake Failure,Serious,1
+269,A0270,2024-03-10,01:04,Chennai,Tamil Nadu,Fog,City Road,Bike,Drunk Driving,Minor,1
+270,A0271,2024-04-13,21:01,Bangalore,Karnataka,Rain,City Road,Truck,Slippery Road,Serious,5
+271,A0272,2024-02-20,20:27,Pune,Maharashtra,Fog,Highway,Bike,Over-speeding,Minor,1
+272,A0273,2024-01-23,17:17,Delhi,Delhi,Fog,City Road,Car,Distraction,Minor,2
+273,A0274,2024-01-10,15:38,Pune,Maharashtra,Rain,Highway,Truck,Low Visibility,Minor,1
+274,A0275,2024-05-01,20:24,Kolkata,West Bengal,Rain,Highway,Truck,Slippery Road,Minor,2
+275,A0276,2024-01-06,03:53,Pune,Maharashtra,Clear,Highway,Auto,Unknown,Fatal,5
+276,A0277,2024-04-05,05:48,Bangalore,Karnataka,Clear,City Road,Bike,Brake Failure,Minor,2
+277,A0278,2024-04-27,14:12,Delhi,Delhi,Rain,Highway,Auto,Slippery Road,Minor,1
+278,A0279,2024-04-17,02:39,Bangalore,Karnataka,Fog,City Road,Truck,Brake Failure,Minor,2
+279,A0280,2024-02-02,15:43,Chennai,Tamil Nadu,Clear,Highway,Car,Drunk Driving,Minor,1
+280,A0281,2024-06-09,10:46,Pune,Maharashtra,Clear,Highway,Car,Unknown,Minor,1
+281,A0282,2024-03-29,21:07,Hyderabad,Telangana,Fog,Highway,Bike,Slippery Road,Minor,1
+282,A0283,2024-03-25,21:41,Delhi,Delhi,Rain,Highway,Truck,Slippery Road,Serious,3
+283,A0284,2024-06-28,13:45,Delhi,Delhi,Rain,Highway,Car,Drunk Driving,Serious,1
+284,A0285,2024-06-20,15:07,Mumbai,Maharashtra,Fog,Highway,Car,Slippery Road,Minor,1
+285,A0286,2024-02-14,20:50,Delhi,Delhi,Clear,Highway,Bike,Brake Failure,Minor,2
+286,A0287,2024-05-12,03:09,Bangalore,Karnataka,Rain,Highway,Bike,Low Visibility,Minor,2
+287,A0288,2024-06-19,21:03,Kolkata,West Bengal,Rain,Highway,Truck,Low Visibility,Fatal,4
+288,A0289,2024-06-27,17:45,Delhi,Delhi,Clear,City Road,Car,Slippery Road,Serious,2
+289,A0290,2024-06-04,21:00,Bangalore,Karnataka,Fog,City Road,Bike,Distraction,Minor,1
+290,A0291,2024-03-04,16:02,Mumbai,Maharashtra,Fog,City Road,Auto,Distraction,Minor,1
+291,A0292,2024-02-15,20:14,Hyderabad,Telangana,Rain,Highway,Truck,Brake Failure,Minor,1
+292,A0293,2024-06-27,21:38,Hyderabad,Telangana,Fog,Highway,Car,Low Visibility,Fatal,2
+293,A0294,2024-02-26,20:34,Kolkata,West Bengal,Fog,Highway,Truck,Over-speeding,Serious,3
+294,A0295,2024-02-24,16:45,Mumbai,Maharashtra,Fog,Highway,Truck,Brake Failure,Minor,1
+295,A0296,2024-01-20,05:34,Delhi,Delhi,Clear,City Road,Car,Brake Failure,Serious,4
+296,A0297,2024-06-09,11:31,Pune,Maharashtra,Clear,Highway,Truck,Over-speeding,Minor,2
+297,A0298,2024-06-03,11:40,Mumbai,Maharashtra,Clear,City Road,Auto,Over-speeding,Fatal,4
+298,A0299,2024-01-08,03:00,Delhi,Delhi,Rain,Highway,Car,Low Visibility,Minor,2
+299,A0300,2024-06-15,17:16,Kolkata,West Bengal,Rain,Highway,Truck,Slippery Road,Minor,2
+300,A0301,2024-03-31,04:52,Pune,Maharashtra,Rain,Highway,Car,Slippery Road,Serious,3
+301,A0302,2024-05-05,10:43,Bangalore,Karnataka,Rain,City Road,Bike,Unknown,Minor,1
+302,A0303,2024-01-17,09:11,Kolkata,West Bengal,Rain,Unknown,Bike,Drunk Driving,Minor,1
+303,A0304,2024-01-22,05:33,Mumbai,Maharashtra,Fog,City Road,Bike,Over-speeding,Minor,2
+304,A0305,2024-05-28,18:04,Pune,Maharashtra,Rain,Highway,Truck,Slippery Road,Minor,1
+305,A0306,2024-01-17,00:32,Bangalore,Karnataka,Clear,City Road,Truck,Slippery Road,Minor,2
+306,A0307,2024-04-15,03:29,Chennai,Tamil Nadu,Rain,Highway,Bike,Distraction,Fatal,4
+307,A0308,2024-01-23,03:10,Mumbai,Maharashtra,Rain,City Road,Car,Unknown,Serious,2
+308,A0309,2024-02-13,10:56,Chennai,Tamil Nadu,Fog,City Road,Truck,Unknown,Serious,4
+309,A0310,2024-06-26,05:35,Delhi,Delhi,Clear,Highway,Car,Over-speeding,Minor,1
+310,A0311,2024-01-21,06:14,Hyderabad,Telangana,Fog,Highway,Car,Drunk Driving,Minor,1
+311,A0312,2024-04-07,15:59,Pune,Maharashtra,Fog,Highway,Car,Brake Failure,Minor,1
+312,A0313,2024-02-02,16:52,Pune,Maharashtra,Clear,City Road,Auto,Slippery Road,Fatal,1
+313,A0314,2024-04-20,23:06,Hyderabad,Telangana,Fog,Highway,Bike,Slippery Road,Serious,5
+314,A0315,2024-05-03,03:23,Kolkata,West Bengal,Rain,Highway,Car,Over-speeding,Minor,1
+315,A0316,2024-02-25,01:29,Kolkata,West Bengal,Fog,City Road,Car,Over-speeding,Minor,1
+316,A0317,2024-01-14,00:57,Kolkata,West Bengal,Clear,Highway,Bike,Over-speeding,Minor,1
+317,A0318,2024-05-11,19:41,Chennai,Tamil Nadu,Rain,Highway,Bike,Over-speeding,Minor,1
+318,A0319,2024-04-15,04:15,Pune,Maharashtra,Fog,Highway,Auto,Distraction,Serious,3
+319,A0320,2024-04-09,23:24,Mumbai,Maharashtra,Fog,Unknown,Auto,Brake Failure,Serious,4
+320,A0321,2024-04-04,17:17,Chennai,Tamil Nadu,Fog,City Road,Bike,Distraction,Minor,2
+321,A0322,2024-03-29,10:53,Pune,Maharashtra,Rain,Highway,Car,Drunk Driving,Minor,1
+322,A0323,2024-03-16,16:15,Hyderabad,Telangana,Rain,Highway,Bike,Distraction,Minor,1
+323,A0324,2024-05-22,17:48,Hyderabad,Telangana,Clear,Highway,Car,Distraction,Minor,2
+324,A0325,2024-01-16,06:47,Chennai,Tamil Nadu,Fog,City Road,Truck,Over-speeding,Minor,2
+325,A0326,2024-05-16,14:29,Delhi,Delhi,Fog,Highway,Bike,Over-speeding,Minor,2
+326,A0327,2024-05-16,00:46,Delhi,Delhi,Rain,City Road,Bike,Unknown,Minor,2
+327,A0328,2024-06-22,08:52,Bangalore,Karnataka,Rain,Highway,Car,Brake Failure,Minor,2
+328,A0329,2024-06-19,13:28,Bangalore,Karnataka,Fog,City Road,Bike,Distraction,Serious,3
+329,A0330,2024-01-02,10:28,Mumbai,Maharashtra,Clear,Highway,Truck,Over-speeding,Serious,3
+330,A0331,2024-01-13,19:51,Delhi,Delhi,Rain,Highway,Car,Low Visibility,Minor,2
+331,A0332,2024-06-16,18:34,Chennai,Tamil Nadu,Fog,Highway,Car,Brake Failure,Serious,1
+332,A0333,2024-03-26,20:33,Kolkata,West Bengal,Clear,Highway,Bike,Low Visibility,Minor,1
+333,A0334,2024-01-28,16:03,Kolkata,West Bengal,Rain,City Road,Bike,Slippery Road,Minor,1
+334,A0335,2024-04-27,12:17,Hyderabad,Telangana,Rain,City Road,Auto,Distraction,Serious,5
+335,A0336,2024-03-12,18:02,Delhi,Delhi,Clear,City Road,Bike,Low Visibility,Serious,2
+336,A0337,2024-05-17,07:57,Mumbai,Maharashtra,Rain,City Road,Bike,Drunk Driving,Minor,1
+337,A0338,2024-06-26,17:46,Kolkata,West Bengal,Clear,Highway,Truck,Over-speeding,Serious,1
+338,A0339,2024-01-09,14:46,Chennai,Tamil Nadu,Rain,City Road,Bike,Slippery Road,Fatal,4
+339,A0340,2024-01-13,14:58,Pune,Maharashtra,Rain,Highway,Auto,Low Visibility,Minor,1
+340,A0341,2024-04-11,06:37,Hyderabad,Telangana,Clear,Highway,Bike,Slippery Road,Minor,1
+341,A0342,2024-02-17,08:35,Chennai,Tamil Nadu,Fog,City Road,Bike,Slippery Road,Minor,1
+342,A0343,2024-04-15,04:52,Pune,Maharashtra,Rain,City Road,Auto,Drunk Driving,Minor,1
+343,A0344,2024-02-12,08:00,Kolkata,West Bengal,Clear,Highway,Bike,Distraction,Minor,1
+344,A0345,2024-01-30,18:00,Delhi,Delhi,Clear,City Road,Car,Unknown,Serious,3
+345,A0346,2024-06-07,05:04,Pune,Maharashtra,Rain,Highway,Car,Drunk Driving,Fatal,5
+346,A0347,2024-05-13,13:33,Chennai,Tamil Nadu,Rain,Highway,Truck,Over-speeding,Minor,1
+347,A0348,2024-04-09,16:22,Kolkata,West Bengal,Fog,Unknown,Car,Over-speeding,Minor,2
+348,A0349,2024-02-10,04:44,Mumbai,Maharashtra,Fog,City Road,Bike,Unknown,Minor,1
+349,A0350,2024-06-12,06:55,Mumbai,Maharashtra,Fog,Highway,Auto,Over-speeding,Minor,1
+350,A0351,2024-03-09,05:39,Mumbai,Maharashtra,Rain,Highway,Bike,Low Visibility,Minor,1
+351,A0352,2024-03-25,02:24,Pune,Maharashtra,Clear,Highway,Bike,Over-speeding,Serious,1
+352,A0353,2024-02-27,12:56,Chennai,Tamil Nadu,Clear,City Road,Bike,Distraction,Minor,1
+353,A0354,2024-01-18,21:43,Kolkata,West Bengal,Fog,Highway,Auto,Distraction,Serious,3
+354,A0355,2024-06-27,11:30,Delhi,Delhi,Fog,City Road,Car,Slippery Road,Fatal,2
+355,A0356,2024-01-19,02:29,Hyderabad,Telangana,Fog,City Road,Auto,Low Visibility,Fatal,5
+356,A0357,2024-05-26,18:22,Hyderabad,Telangana,Rain,Unknown,Car,Distraction,Serious,3
+357,A0358,2024-05-21,10:15,Bangalore,Karnataka,Rain,Highway,Car,Distraction,Minor,2
+358,A0359,2024-05-20,04:27,Chennai,Tamil Nadu,Rain,City Road,Auto,Slippery Road,Serious,4
+359,A0360,2024-03-06,14:26,Pune,Maharashtra,Clear,City Road,Car,Slippery Road,Minor,1
+360,A0361,2024-03-07,02:46,Chennai,Tamil Nadu,Clear,City Road,Auto,Slippery Road,Fatal,4
+361,A0362,2024-05-06,04:09,Chennai,Tamil Nadu,Clear,Highway,Bike,Drunk Driving,Minor,2
+362,A0363,2024-05-17,05:34,Delhi,Delhi,Rain,Highway,Truck,Drunk Driving,Serious,4
+363,A0364,2024-02-02,10:33,Chennai,Tamil Nadu,Clear,City Road,Bike,Over-speeding,Minor,2
+364,A0365,2024-02-11,18:14,Pune,Maharashtra,Fog,City Road,Truck,Distraction,Minor,1
+365,A0366,2024-01-23,21:42,Mumbai,Maharashtra,Fog,Highway,Truck,Drunk Driving,Minor,1
+366,A0367,2024-01-10,05:27,Pune,Maharashtra,Fog,City Road,Bike,Over-speeding,Serious,2
+367,A0368,2024-01-29,14:28,Pune,Maharashtra,Fog,Highway,Auto,Over-speeding,Minor,2
+368,A0369,2024-03-24,02:50,Hyderabad,Telangana,Rain,Highway,Truck,Slippery Road,Serious,5
+369,A0370,2024-01-29,03:23,Delhi,Delhi,Rain,Highway,Auto,Low Visibility,Minor,1
+370,A0371,2024-05-20,14:38,Mumbai,Maharashtra,Fog,Unknown,Car,Slippery Road,Serious,1
+371,A0372,2024-01-24,22:31,Pune,Maharashtra,Clear,City Road,Auto,Distraction,Serious,2
+372,A0373,2024-03-15,22:26,Pune,Maharashtra,Clear,Highway,Auto,Low Visibility,Minor,2
+373,A0374,2024-04-28,03:49,Pune,Maharashtra,Rain,Highway,Auto,Slippery Road,Minor,1
+374,A0375,2024-02-27,05:51,Pune,Maharashtra,Fog,Highway,Car,Drunk Driving,Minor,2
+375,A0376,2024-04-13,06:13,Mumbai,Maharashtra,Fog,Highway,Bike,Drunk Driving,Minor,1
+376,A0377,2024-04-21,05:07,Delhi,Delhi,Fog,City Road,Car,Low Visibility,Fatal,4
+377,A0378,2024-04-01,14:04,Kolkata,West Bengal,Fog,Unknown,Bike,Distraction,Fatal,4
+378,A0379,2024-05-16,01:43,Delhi,Delhi,Rain,City Road,Car,Unknown,Minor,1
+379,A0380,2024-05-16,18:14,Bangalore,Karnataka,Rain,City Road,Truck,Slippery Road,Serious,5
+380,A0381,2024-05-20,16:34,Kolkata,West Bengal,Fog,Highway,Car,Low Visibility,Minor,2
+381,A0382,2024-04-17,04:05,Mumbai,Maharashtra,Rain,City Road,Car,Drunk Driving,Minor,1
+382,A0383,2024-06-22,12:47,Chennai,Tamil Nadu,Fog,City Road,Auto,Distraction,Minor,1
+383,A0384,2024-02-08,12:14,Pune,Maharashtra,Fog,City Road,Auto,Low Visibility,Serious,4
+384,A0385,2024-01-11,10:08,Pune,Maharashtra,Fog,City Road,Auto,Slippery Road,Minor,2
+385,A0386,2024-05-24,00:07,Chennai,Tamil Nadu,Fog,City Road,Car,Slippery Road,Minor,2
+386,A0387,2024-03-28,16:09,Delhi,Delhi,Rain,City Road,Truck,Brake Failure,Minor,1
+387,A0388,2024-05-04,03:23,Delhi,Delhi,Clear,City Road,Auto,Unknown,Minor,2
+388,A0389,2024-05-29,19:37,Bangalore,Karnataka,Fog,Highway,Car,Brake Failure,Minor,2
+389,A0390,2024-06-24,07:57,Pune,Maharashtra,Clear,Highway,Auto,Distraction,Minor,1
+390,A0391,2024-03-31,16:05,Delhi,Delhi,Fog,Highway,Bike,Drunk Driving,Minor,2
+391,A0392,2024-04-17,14:01,Hyderabad,Telangana,Clear,City Road,Car,Over-speeding,Fatal,4
+392,A0393,2024-05-18,08:04,Delhi,Delhi,Rain,City Road,Auto,Slippery Road,Minor,1
+393,A0394,2024-06-19,20:40,Pune,Maharashtra,Rain,Highway,Truck,Over-speeding,Minor,1
+394,A0395,2024-02-20,04:44,Mumbai,Maharashtra,Fog,Highway,Bike,Distraction,Serious,1
+395,A0396,2024-02-19,14:10,Bangalore,Karnataka,Rain,Highway,Bike,Over-speeding,Minor,2
+396,A0397,2024-03-30,21:21,Kolkata,West Bengal,Rain,City Road,Bike,Distraction,Minor,1
+397,A0398,2024-04-20,10:39,Hyderabad,Telangana,Clear,City Road,Truck,Unknown,Serious,1
+398,A0399,2024-04-01,19:42,Pune,Maharashtra,Rain,City Road,Car,Drunk Driving,Serious,4
+399,A0400,2024-04-03,21:24,Delhi,Delhi,Clear,City Road,Truck,Brake Failure,Minor,1
+400,A0401,2024-01-24,22:18,Delhi,Delhi,Clear,City Road,Car,Slippery Road,Serious,4
+401,A0402,2024-01-04,10:18,Kolkata,West Bengal,Clear,City Road,Truck,Drunk Driving,Minor,1
+402,A0403,2024-04-27,06:11,Delhi,Delhi,Clear,City Road,Truck,Slippery Road,Minor,1
+403,A0404,2024-02-13,03:31,Mumbai,Maharashtra,Rain,City Road,Bike,Distraction,Minor,2
+404,A0405,2024-03-29,20:45,Delhi,Delhi,Rain,City Road,Auto,Slippery Road,Fatal,1
+405,A0406,2024-03-08,05:52,Chennai,Tamil Nadu,Clear,Highway,Auto,Slippery Road,Serious,3
+406,A0407,2024-01-07,03:08,Kolkata,West Bengal,Rain,Highway,Truck,Over-speeding,Serious,4
+407,A0408,2024-01-17,19:05,Delhi,Delhi,Clear,City Road,Bike,Brake Failure,Minor,1
+408,A0409,2024-06-29,01:36,Bangalore,Karnataka,Rain,City Road,Car,Slippery Road,Minor,2
+409,A0410,2024-05-06,12:25,Delhi,Delhi,Fog,Highway,Bike,Distraction,Minor,2
+410,A0411,2024-03-31,00:39,Mumbai,Maharashtra,Clear,City Road,Bike,Low Visibility,Minor,2
+411,A0412,2024-06-19,02:56,Pune,Maharashtra,Clear,Highway,Auto,Distraction,Minor,2
+412,A0413,2024-02-14,02:08,Pune,Maharashtra,Clear,City Road,Truck,Distraction,Minor,1
+413,A0414,2024-03-15,02:48,Bangalore,Karnataka,Clear,Highway,Car,Over-speeding,Minor,2
+414,A0415,2024-04-01,03:55,Delhi,Delhi,Fog,City Road,Bike,Low Visibility,Minor,1
+415,A0416,2024-04-28,17:47,Pune,Maharashtra,Rain,City Road,Car,Over-speeding,Minor,2
+416,A0417,2024-05-18,10:54,Kolkata,West Bengal,Fog,City Road,Truck,Drunk Driving,Serious,1
+417,A0418,2024-01-13,16:47,Chennai,Tamil Nadu,Clear,City Road,Bike,Over-speeding,Serious,5
+418,A0419,2024-06-15,04:10,Bangalore,Karnataka,Rain,Highway,Car,Brake Failure,Minor,2
+419,A0420,2024-06-28,08:14,Bangalore,Karnataka,Fog,Highway,Truck,Distraction,Minor,2
+420,A0421,2024-05-27,15:50,Hyderabad,Telangana,Rain,City Road,Car,Slippery Road,Fatal,3
+421,A0422,2024-05-10,06:42,Chennai,Tamil Nadu,Fog,Highway,Bike,Brake Failure,Serious,1
+422,A0423,2024-05-18,09:57,Bangalore,Karnataka,Rain,Highway,Auto,Low Visibility,Fatal,4
+423,A0424,2024-03-17,13:02,Hyderabad,Telangana,Fog,City Road,Truck,Over-speeding,Serious,4
+424,A0425,2024-03-02,11:35,Mumbai,Maharashtra,Fog,Highway,Car,Brake Failure,Serious,5
+425,A0426,2024-03-26,03:36,Bangalore,Karnataka,Rain,City Road,Auto,Brake Failure,Minor,2
+426,A0427,2024-05-04,14:46,Chennai,Tamil Nadu,Fog,Highway,Car,Drunk Driving,Minor,1
+427,A0428,2024-06-12,18:07,Chennai,Tamil Nadu,Rain,City Road,Auto,Drunk Driving,Minor,2
+428,A0429,2024-06-25,13:52,Delhi,Delhi,Clear,City Road,Auto,Brake Failure,Serious,2
+429,A0430,2024-05-13,14:57,Chennai,Tamil Nadu,Fog,Highway,Truck,Brake Failure,Minor,2
+430,A0431,2024-01-30,01:33,Delhi,Delhi,Rain,City Road,Truck,Slippery Road,Serious,4
+431,A0432,2024-03-29,03:59,Delhi,Delhi,Clear,Unknown,Car,Low Visibility,Minor,1
+432,A0433,2024-04-08,16:55,Delhi,Delhi,Rain,City Road,Car,Low Visibility,Serious,3
+433,A0434,2024-01-05,19:22,Chennai,Tamil Nadu,Clear,Highway,Car,Over-speeding,Serious,3
+434,A0435,2024-05-24,18:10,Pune,Maharashtra,Fog,City Road,Car,Low Visibility,Minor,1
+435,A0436,2024-04-07,12:05,Delhi,Delhi,Rain,Highway,Auto,Over-speeding,Serious,4
+436,A0437,2024-06-18,20:03,Delhi,Delhi,Fog,Unknown,Auto,Brake Failure,Minor,1
+437,A0438,2024-03-09,12:01,Bangalore,Karnataka,Rain,Highway,Auto,Distraction,Minor,1
+438,A0439,2024-02-15,02:14,Bangalore,Karnataka,Rain,Highway,Truck,Low Visibility,Fatal,2
+439,A0440,2024-05-05,14:42,Kolkata,West Bengal,Fog,Highway,Truck,Brake Failure,Minor,1
+440,A0441,2024-01-09,11:53,Delhi,Delhi,Fog,City Road,Truck,Brake Failure,Serious,2
+441,A0442,2024-01-05,10:46,Mumbai,Maharashtra,Fog,Highway,Bike,Distraction,Fatal,4
+442,A0443,2024-05-05,17:55,Kolkata,West Bengal,Rain,Highway,Car,Drunk Driving,Minor,1
+443,A0444,2024-01-01,01:20,Pune,Maharashtra,Clear,City Road,Truck,Brake Failure,Serious,3
+444,A0445,2024-06-15,12:13,Pune,Maharashtra,Fog,Highway,Car,Unknown,Serious,3
+445,A0446,2024-02-07,02:28,Mumbai,Maharashtra,Rain,Highway,Bike,Low Visibility,Minor,2
+446,A0447,2024-03-24,06:13,Chennai,Tamil Nadu,Rain,Highway,Truck,Distraction,Minor,2
+447,A0448,2024-04-15,11:27,Kolkata,West Bengal,Fog,City Road,Truck,Low Visibility,Minor,1
+448,A0449,2024-06-09,12:30,Delhi,Delhi,Fog,Highway,Auto,Over-speeding,Serious,2
+449,A0450,2024-02-27,12:23,Delhi,Delhi,Clear,Highway,Car,Low Visibility,Minor,1
+450,A0451,2024-05-06,07:07,Chennai,Tamil Nadu,Clear,Highway,Truck,Distraction,Serious,5
+451,A0452,2024-06-07,08:55,Mumbai,Maharashtra,Fog,City Road,Truck,Over-speeding,Serious,1
+452,A0453,2024-02-24,16:00,Mumbai,Maharashtra,Clear,Highway,Truck,Slippery Road,Minor,2
+453,A0454,2024-03-09,13:04,Chennai,Tamil Nadu,Fog,Highway,Car,Slippery Road,Minor,1
+454,A0455,2024-04-26,13:35,Kolkata,West Bengal,Clear,City Road,Bike,Over-speeding,Serious,3
+455,A0456,2024-06-19,23:47,Pune,Maharashtra,Fog,Highway,Auto,Drunk Driving,Serious,2
+456,A0457,2024-04-11,13:15,Mumbai,Maharashtra,Clear,Unknown,Auto,Slippery Road,Fatal,1
+457,A0458,2024-02-01,13:17,Delhi,Delhi,Fog,Unknown,Car,Drunk Driving,Serious,3
+458,A0459,2024-05-16,00:09,Chennai,Tamil Nadu,Rain,Highway,Auto,Brake Failure,Minor,1
+459,A0460,2024-01-15,14:58,Bangalore,Karnataka,Rain,Unknown,Truck,Drunk Driving,Serious,2
+460,A0461,2024-02-04,10:13,Bangalore,Karnataka,Fog,Highway,Bike,Low Visibility,Minor,1
+461,A0462,2024-01-19,07:09,Delhi,Delhi,Rain,City Road,Truck,Slippery Road,Serious,4
+462,A0463,2024-03-19,06:32,Delhi,Delhi,Rain,City Road,Truck,Drunk Driving,Serious,1
+463,A0464,2024-05-06,11:12,Mumbai,Maharashtra,Clear,City Road,Car,Over-speeding,Minor,2
+464,A0465,2024-05-17,10:01,Kolkata,West Bengal,Fog,City Road,Truck,Over-speeding,Minor,2
+465,A0466,2024-01-02,04:19,Delhi,Delhi,Clear,City Road,Car,Brake Failure,Minor,2
+466,A0467,2024-05-12,18:19,Pune,Maharashtra,Clear,Highway,Auto,Drunk Driving,Minor,1
+467,A0468,2024-05-02,13:42,Chennai,Tamil Nadu,Clear,Highway,Auto,Drunk Driving,Serious,2
+468,A0469,2024-02-01,02:59,Pune,Maharashtra,Rain,Highway,Bike,Slippery Road,Minor,2
+469,A0470,2024-05-11,11:43,Mumbai,Maharashtra,Rain,Highway,Car,Brake Failure,Minor,2
+470,A0471,2024-03-04,18:19,Kolkata,West Bengal,Fog,City Road,Car,Distraction,Serious,1
+471,A0472,2024-05-12,01:22,Bangalore,Karnataka,Rain,City Road,Car,Slippery Road,Serious,3
+472,A0473,2024-01-20,14:34,Hyderabad,Telangana,Rain,Highway,Auto,Brake Failure,Minor,2
+473,A0474,2024-06-22,23:41,Chennai,Tamil Nadu,Fog,Highway,Car,Drunk Driving,Minor,2
+474,A0475,2024-01-24,06:19,Chennai,Tamil Nadu,Rain,City Road,Truck,Over-speeding,Minor,1
+475,A0476,2024-03-22,09:52,Mumbai,Maharashtra,Clear,Highway,Bike,Distraction,Minor,2
+476,A0477,2024-04-20,13:42,Chennai,Tamil Nadu,Clear,Highway,Car,Brake Failure,Serious,5
+477,A0478,2024-04-01,15:23,Kolkata,West Bengal,Rain,City Road,Auto,Slippery Road,Fatal,1
+478,A0479,2024-06-19,05:56,Delhi,Delhi,Rain,Highway,Auto,Slippery Road,Minor,1
+479,A0480,2024-03-31,18:35,Pune,Maharashtra,Clear,Highway,Car,Distraction,Fatal,2
+480,A0481,2024-01-15,09:49,Pune,Maharashtra,Clear,Highway,Car,Drunk Driving,Serious,3
+481,A0482,2024-01-15,13:41,Chennai,Tamil Nadu,Fog,City Road,Auto,Distraction,Minor,1
+482,A0483,2024-02-28,03:12,Mumbai,Maharashtra,Fog,City Road,Truck,Drunk Driving,Minor,1
+483,A0484,2024-03-15,16:09,Delhi,Delhi,Fog,City Road,Car,Drunk Driving,Serious,5
+484,A0485,2024-01-09,22:57,Mumbai,Maharashtra,Rain,Highway,Car,Brake Failure,Minor,2
+485,A0486,2024-04-06,15:10,Pune,Maharashtra,Rain,City Road,Car,Distraction,Minor,1
+486,A0487,2024-02-16,19:09,Chennai,Tamil Nadu,Fog,Highway,Bike,Brake Failure,Serious,2
+487,A0488,2024-01-01,18:57,Hyderabad,Telangana,Rain,Highway,Car,Distraction,Serious,5
+488,A0489,2024-06-07,18:01,Mumbai,Maharashtra,Clear,Highway,Bike,Slippery Road,Fatal,4
+489,A0490,2024-04-16,00:51,Pune,Maharashtra,Rain,Highway,Bike,Brake Failure,Serious,5
+490,A0491,2024-01-20,15:53,Hyderabad,Telangana,Clear,Highway,Car,Brake Failure,Fatal,1
+491,A0492,2024-06-28,12:36,Pune,Maharashtra,Rain,Highway,Car,Distraction,Minor,2
+492,A0493,2024-02-26,03:28,Hyderabad,Telangana,Fog,City Road,Car,Distraction,Minor,1
+493,A0494,2024-03-12,06:45,Mumbai,Maharashtra,Fog,City Road,Car,Distraction,Minor,1
+494,A0495,2024-05-19,12:00,Hyderabad,Telangana,Rain,City Road,Auto,Drunk Driving,Minor,2
+495,A0496,2024-04-25,22:33,Chennai,Tamil Nadu,Rain,City Road,Truck,Unknown,Minor,1
+496,A0497,2024-02-16,04:52,Delhi,Delhi,Clear,Highway,Bike,Brake Failure,Minor,2
+497,A0498,2024-04-17,08:31,Mumbai,Maharashtra,Clear,Highway,Truck,Brake Failure,Minor,2
+498,A0499,2024-01-11,16:15,Kolkata,West Bengal,Fog,City Road,Car,Distraction,Minor,2
+499,A0500,2024-03-12,19:50,Bangalore,Karnataka,Clear,City Road,Car,Slippery Road,Serious,4
+500,A0501,2024-02-06,04:35,Hyderabad,Telangana,Rain,Highway,Auto,Drunk Driving,Minor,1
+501,A0502,2024-05-09,15:28,Chennai,Tamil Nadu,Rain,Highway,Car,Distraction,Serious,3
+502,A0503,2024-06-28,08:40,Chennai,Tamil Nadu,Fog,City Road,Car,Slippery Road,Minor,2
+503,A0504,2024-06-20,19:13,Pune,Maharashtra,Clear,Highway,Car,Slippery Road,Fatal,5
+504,A0505,2024-03-12,05:18,Delhi,Delhi,Rain,Unknown,Car,Low Visibility,Serious,1
+505,A0506,2024-05-28,18:59,Pune,Maharashtra,Clear,Highway,Bike,Distraction,Minor,1
+506,A0507,2024-04-19,11:52,Chennai,Tamil Nadu,Rain,Highway,Car,Brake Failure,Minor,2
+507,A0508,2024-06-05,07:14,Pune,Maharashtra,Rain,City Road,Auto,Over-speeding,Minor,2
+508,A0509,2024-05-29,15:38,Chennai,Tamil Nadu,Clear,Highway,Bike,Slippery Road,Minor,2
+509,A0510,2024-01-17,02:05,Bangalore,Karnataka,Clear,Highway,Auto,Drunk Driving,Serious,1
+510,A0511,2024-06-26,11:09,Bangalore,Karnataka,Fog,Highway,Car,Brake Failure,Serious,3
+511,A0512,2024-01-13,19:11,Kolkata,West Bengal,Rain,Unknown,Truck,Slippery Road,Minor,2
+512,A0513,2024-03-26,19:59,Chennai,Tamil Nadu,Clear,Highway,Bike,Slippery Road,Minor,2
+513,A0514,2024-02-21,01:10,Kolkata,West Bengal,Fog,Highway,Truck,Over-speeding,Minor,2
+514,A0515,2024-05-28,01:11,Pune,Maharashtra,Rain,City Road,Car,Over-speeding,Minor,2
+515,A0516,2024-03-05,13:59,Kolkata,West Bengal,Fog,City Road,Car,Over-speeding,Serious,4
+516,A0517,2024-02-24,22:20,Delhi,Delhi,Clear,City Road,Car,Brake Failure,Serious,2
+517,A0518,2024-05-06,10:29,Delhi,Delhi,Clear,City Road,Bike,Distraction,Fatal,2
+518,A0519,2024-02-08,19:20,Hyderabad,Telangana,Fog,City Road,Car,Low Visibility,Serious,1
+519,A0520,2024-01-01,11:21,Chennai,Tamil Nadu,Rain,Highway,Bike,Over-speeding,Minor,2
+520,A0521,2024-01-17,22:17,Pune,Maharashtra,Clear,City Road,Car,Brake Failure,Minor,2
+521,A0522,2024-03-14,15:22,Hyderabad,Telangana,Fog,City Road,Car,Over-speeding,Fatal,1
+522,A0523,2024-02-05,10:46,Delhi,Delhi,Clear,Highway,Auto,Distraction,Minor,1
+523,A0524,2024-01-18,18:03,Hyderabad,Telangana,Fog,City Road,Car,Low Visibility,Minor,2
+524,A0525,2024-05-26,09:35,Delhi,Delhi,Rain,Highway,Auto,Drunk Driving,Minor,2
+525,A0526,2024-04-29,00:10,Kolkata,West Bengal,Clear,City Road,Bike,Slippery Road,Minor,2
+526,A0527,2024-02-07,11:40,Bangalore,Karnataka,Rain,Highway,Bike,Drunk Driving,Serious,1
+527,A0528,2024-03-14,22:54,Pune,Maharashtra,Rain,Highway,Car,Drunk Driving,Minor,1
+528,A0529,2024-01-21,11:45,Kolkata,West Bengal,Fog,City Road,Car,Unknown,Serious,3
+529,A0530,2024-03-29,08:16,Kolkata,West Bengal,Fog,Highway,Car,Over-speeding,Minor,2
+530,A0531,2024-03-30,20:58,Mumbai,Maharashtra,Rain,City Road,Auto,Slippery Road,Minor,1
+531,A0532,2024-02-06,02:13,Mumbai,Maharashtra,Rain,Highway,Truck,Drunk Driving,Minor,1
+532,A0533,2024-05-25,01:18,Chennai,Tamil Nadu,Rain,Highway,Car,Low Visibility,Fatal,3
+533,A0534,2024-01-18,03:36,Mumbai,Maharashtra,Rain,Highway,Car,Drunk Driving,Minor,1
+534,A0535,2024-02-21,00:16,Kolkata,West Bengal,Fog,City Road,Bike,Brake Failure,Minor,1
+535,A0536,2024-01-08,06:35,Chennai,Tamil Nadu,Clear,Highway,Auto,Unknown,Minor,1
+536,A0537,2024-02-28,02:35,Mumbai,Maharashtra,Fog,Highway,Car,Low Visibility,Serious,1
+537,A0538,2024-05-17,02:59,Pune,Maharashtra,Clear,Highway,Car,Brake Failure,Minor,1
+538,A0539,2024-05-14,06:00,Chennai,Tamil Nadu,Rain,Highway,Car,Low Visibility,Minor,1
+539,A0540,2024-06-11,11:35,Delhi,Delhi,Clear,City Road,Car,Brake Failure,Serious,4
+540,A0541,2024-03-16,08:52,Mumbai,Maharashtra,Rain,Highway,Truck,Distraction,Minor,1
+541,A0542,2024-05-26,05:06,Mumbai,Maharashtra,Rain,Highway,Truck,Slippery Road,Minor,2
+542,A0543,2024-01-26,19:01,Pune,Maharashtra,Rain,City Road,Bike,Over-speeding,Serious,1
+543,A0544,2024-06-12,09:42,Chennai,Tamil Nadu,Rain,City Road,Car,Unknown,Minor,1
+544,A0545,2024-05-18,20:26,Delhi,Delhi,Fog,Highway,Truck,Low Visibility,Minor,1
+545,A0546,2024-01-23,09:14,Chennai,Tamil Nadu,Fog,City Road,Auto,Slippery Road,Serious,1
+546,A0547,2024-03-25,00:52,Delhi,Delhi,Fog,City Road,Bike,Drunk Driving,Fatal,3
+547,A0548,2024-06-23,02:44,Delhi,Delhi,Fog,City Road,Bike,Over-speeding,Minor,1
+548,A0549,2024-05-04,06:51,Mumbai,Maharashtra,Rain,City Road,Bike,Slippery Road,Serious,5
+549,A0550,2024-03-19,07:25,Bangalore,Karnataka,Clear,Highway,Auto,Drunk Driving,Fatal,4
+550,A0551,2024-02-07,16:37,Bangalore,Karnataka,Clear,Highway,Truck,Distraction,Serious,1
+551,A0552,2024-03-25,08:43,Chennai,Tamil Nadu,Rain,City Road,Auto,Unknown,Minor,2
+552,A0553,2024-02-01,13:54,Mumbai,Maharashtra,Fog,City Road,Auto,Low Visibility,Minor,1
+553,A0554,2024-04-28,00:21,Hyderabad,Telangana,Clear,Unknown,Car,Slippery Road,Minor,1
+554,A0555,2024-05-22,14:00,Bangalore,Karnataka,Fog,City Road,Car,Brake Failure,Minor,2
+555,A0556,2024-04-29,22:36,Hyderabad,Telangana,Rain,Highway,Truck,Low Visibility,Minor,2
+556,A0557,2024-04-28,06:29,Bangalore,Karnataka,Fog,Highway,Truck,Brake Failure,Serious,3
+557,A0558,2024-06-13,09:15,Bangalore,Karnataka,Clear,City Road,Auto,Slippery Road,Fatal,1
+558,A0559,2024-02-11,04:52,Mumbai,Maharashtra,Clear,City Road,Car,Drunk Driving,Minor,2
+559,A0560,2024-01-01,12:44,Delhi,Delhi,Clear,Highway,Car,Drunk Driving,Serious,2
+560,A0561,2024-01-04,19:21,Mumbai,Maharashtra,Rain,City Road,Car,Slippery Road,Minor,2
+561,A0562,2024-02-11,22:51,Kolkata,West Bengal,Clear,Highway,Car,Low Visibility,Fatal,1
+562,A0563,2024-01-26,19:20,Delhi,Delhi,Rain,Highway,Car,Distraction,Minor,1
+563,A0564,2024-04-18,21:14,Delhi,Delhi,Fog,City Road,Truck,Over-speeding,Minor,2
+564,A0565,2024-04-25,16:12,Pune,Maharashtra,Fog,Highway,Car,Over-speeding,Minor,2
+565,A0566,2024-03-18,04:29,Bangalore,Karnataka,Fog,Highway,Bike,Slippery Road,Serious,1
+566,A0567,2024-02-22,05:52,Pune,Maharashtra,Clear,Unknown,Car,Over-speeding,Serious,1
+567,A0568,2024-05-31,17:36,Mumbai,Maharashtra,Clear,Highway,Truck,Over-speeding,Minor,2
+568,A0569,2024-06-11,23:50,Chennai,Tamil Nadu,Fog,City Road,Truck,Distraction,Fatal,5
+569,A0570,2024-04-24,23:33,Bangalore,Karnataka,Rain,Highway,Auto,Low Visibility,Serious,3
+570,A0571,2024-04-14,06:30,Hyderabad,Telangana,Clear,Highway,Bike,Slippery Road,Minor,1
+571,A0572,2024-04-23,07:22,Delhi,Delhi,Fog,City Road,Car,Low Visibility,Minor,2
+572,A0573,2024-04-21,08:20,Hyderabad,Telangana,Clear,City Road,Car,Brake Failure,Minor,1
+573,A0574,2024-03-01,21:45,Delhi,Delhi,Rain,Highway,Car,Low Visibility,Minor,1
+574,A0575,2024-06-25,11:12,Kolkata,West Bengal,Rain,Highway,Car,Distraction,Minor,1
+575,A0576,2024-02-25,11:06,Chennai,Tamil Nadu,Fog,City Road,Car,Drunk Driving,Serious,5
+576,A0577,2024-06-02,15:34,Delhi,Delhi,Rain,City Road,Bike,Brake Failure,Minor,1
+577,A0578,2024-01-22,12:27,Kolkata,West Bengal,Fog,Highway,Auto,Low Visibility,Fatal,3
+578,A0579,2024-05-20,16:44,Hyderabad,Telangana,Fog,Highway,Auto,Drunk Driving,Minor,1
+579,A0580,2024-05-04,10:15,Hyderabad,Telangana,Clear,City Road,Bike,Slippery Road,Minor,1
+580,A0581,2024-01-21,04:32,Kolkata,West Bengal,Fog,City Road,Car,Drunk Driving,Minor,1
+581,A0582,2024-06-16,20:09,Hyderabad,Telangana,Rain,City Road,Truck,Drunk Driving,Minor,2
+582,A0583,2024-03-08,15:03,Bangalore,Karnataka,Rain,Highway,Auto,Distraction,Serious,1
+583,A0584,2024-06-15,20:17,Bangalore,Karnataka,Clear,Highway,Bike,Slippery Road,Minor,1
+584,A0585,2024-02-15,18:08,Kolkata,West Bengal,Rain,Highway,Truck,Distraction,Minor,2
+585,A0586,2024-02-18,16:19,Hyderabad,Telangana,Rain,Highway,Bike,Slippery Road,Serious,4
+586,A0587,2024-02-29,14:15,Chennai,Tamil Nadu,Clear,City Road,Bike,Drunk Driving,Serious,1
+587,A0588,2024-04-19,16:37,Delhi,Delhi,Rain,Highway,Truck,Slippery Road,Minor,2
+588,A0589,2024-02-04,01:10,Bangalore,Karnataka,Clear,City Road,Auto,Drunk Driving,Serious,1
+589,A0590,2024-01-12,03:57,Bangalore,Karnataka,Clear,City Road,Bike,Slippery Road,Serious,1
+590,A0591,2024-04-23,03:47,Bangalore,Karnataka,Rain,Highway,Car,Brake Failure,Serious,3
+591,A0592,2024-01-16,01:17,Hyderabad,Telangana,Clear,Highway,Truck,Low Visibility,Fatal,4
+592,A0593,2024-05-31,19:42,Pune,Maharashtra,Fog,City Road,Car,Low Visibility,Minor,1
+593,A0594,2024-05-29,02:19,Delhi,Delhi,Rain,Highway,Bike,Brake Failure,Serious,1
+594,A0595,2024-06-16,14:16,Chennai,Tamil Nadu,Rain,City Road,Truck,Distraction,Minor,1
+595,A0596,2024-02-23,16:33,Chennai,Tamil Nadu,Clear,City Road,Truck,Slippery Road,Minor,2
+596,A0597,2024-06-10,22:37,Chennai,Tamil Nadu,Fog,City Road,Auto,Distraction,Minor,1
+597,A0598,2024-05-28,15:47,Hyderabad,Telangana,Clear,Highway,Truck,Over-speeding,Serious,3
+598,A0599,2024-02-28,07:53,Bangalore,Karnataka,Clear,City Road,Truck,Low Visibility,Serious,2
+599,A0600,2024-06-09,01:16,Chennai,Tamil Nadu,Rain,Highway,Truck,Distraction,Minor,2
+600,A0601,2024-06-24,07:40,Kolkata,West Bengal,Fog,Highway,Bike,Slippery Road,Minor,2
+601,A0602,2024-01-22,09:25,Hyderabad,Telangana,Fog,Highway,Auto,Brake Failure,Serious,2
+602,A0603,2024-03-14,07:23,Hyderabad,Telangana,Clear,City Road,Truck,Slippery Road,Minor,2
+603,A0604,2024-04-19,14:11,Chennai,Tamil Nadu,Rain,City Road,Auto,Over-speeding,Minor,1
+604,A0605,2024-04-27,02:50,Delhi,Delhi,Fog,Highway,Car,Over-speeding,Serious,2
+605,A0606,2024-03-28,00:40,Pune,Maharashtra,Clear,City Road,Bike,Brake Failure,Minor,1
+606,A0607,2024-06-07,20:44,Bangalore,Karnataka,Clear,Highway,Car,Distraction,Minor,1
+607,A0608,2024-03-25,15:47,Chennai,Tamil Nadu,Rain,Highway,Auto,Unknown,Minor,2
+608,A0609,2024-06-11,14:28,Kolkata,West Bengal,Rain,Highway,Auto,Slippery Road,Serious,5
+609,A0610,2024-06-27,23:06,Mumbai,Maharashtra,Rain,City Road,Auto,Slippery Road,Fatal,1
+610,A0611,2024-03-11,09:58,Kolkata,West Bengal,Rain,City Road,Bike,Drunk Driving,Minor,1
+611,A0612,2024-04-09,19:51,Mumbai,Maharashtra,Rain,Highway,Bike,Brake Failure,Minor,1
+612,A0613,2024-05-29,04:35,Bangalore,Karnataka,Rain,Highway,Car,Slippery Road,Fatal,5
+613,A0614,2024-02-14,05:00,Pune,Maharashtra,Rain,Highway,Truck,Over-speeding,Fatal,3
+614,A0615,2024-02-24,04:27,Mumbai,Maharashtra,Clear,Highway,Auto,Distraction,Fatal,1
+615,A0616,2024-01-04,02:42,Kolkata,West Bengal,Clear,City Road,Car,Distraction,Serious,2
+616,A0617,2024-02-08,23:06,Mumbai,Maharashtra,Fog,Highway,Auto,Slippery Road,Minor,1
+617,A0618,2024-01-23,14:12,Pune,Maharashtra,Rain,Highway,Auto,Drunk Driving,Minor,1
+618,A0619,2024-04-28,09:24,Pune,Maharashtra,Fog,Unknown,Car,Slippery Road,Serious,5
+619,A0620,2024-01-09,11:38,Kolkata,West Bengal,Fog,City Road,Truck,Low Visibility,Serious,1
+620,A0621,2024-05-30,09:29,Delhi,Delhi,Fog,City Road,Bike,Drunk Driving,Fatal,1
+621,A0622,2024-02-18,07:30,Delhi,Delhi,Fog,City Road,Auto,Distraction,Minor,2
+622,A0623,2024-04-01,04:18,Chennai,Tamil Nadu,Rain,City Road,Bike,Distraction,Serious,4
+623,A0624,2024-05-15,04:11,Bangalore,Karnataka,Rain,Highway,Auto,Drunk Driving,Minor,1
+624,A0625,2024-02-10,16:07,Kolkata,West Bengal,Rain,City Road,Car,Slippery Road,Serious,3
+625,A0626,2024-01-26,10:18,Kolkata,West Bengal,Rain,Highway,Car,Drunk Driving,Minor,2
+626,A0627,2024-01-21,20:08,Hyderabad,Telangana,Fog,City Road,Auto,Distraction,Minor,2
+627,A0628,2024-02-24,13:46,Kolkata,West Bengal,Fog,City Road,Truck,Unknown,Serious,3
+628,A0629,2024-04-17,04:59,Bangalore,Karnataka,Clear,City Road,Truck,Slippery Road,Serious,2
+629,A0630,2024-02-08,06:28,Mumbai,Maharashtra,Clear,City Road,Bike,Over-speeding,Minor,1
+630,A0631,2024-05-18,22:57,Mumbai,Maharashtra,Rain,Highway,Bike,Low Visibility,Minor,1
+631,A0632,2024-01-04,18:53,Pune,Maharashtra,Clear,City Road,Bike,Drunk Driving,Minor,2
+632,A0633,2024-01-24,08:03,Chennai,Tamil Nadu,Rain,Highway,Bike,Brake Failure,Serious,2
+633,A0634,2024-04-19,08:30,Mumbai,Maharashtra,Fog,City Road,Car,Low Visibility,Minor,2
+634,A0635,2024-05-18,20:17,Pune,Maharashtra,Clear,Highway,Truck,Drunk Driving,Minor,2
+635,A0636,2024-01-11,21:56,Bangalore,Karnataka,Rain,City Road,Bike,Brake Failure,Minor,2
+636,A0637,2024-04-06,08:54,Bangalore,Karnataka,Clear,Highway,Auto,Slippery Road,Minor,2
+637,A0638,2024-02-26,06:34,Mumbai,Maharashtra,Fog,City Road,Truck,Slippery Road,Minor,2
+638,A0639,2024-01-17,02:11,Kolkata,West Bengal,Rain,City Road,Auto,Unknown,Minor,1
+639,A0640,2024-05-20,17:10,Kolkata,West Bengal,Fog,Unknown,Car,Low Visibility,Serious,4
+640,A0641,2024-06-06,15:09,Delhi,Delhi,Clear,City Road,Auto,Slippery Road,Minor,1
+641,A0642,2024-03-10,13:26,Mumbai,Maharashtra,Rain,Highway,Car,Distraction,Minor,2
+642,A0643,2024-06-09,20:15,Mumbai,Maharashtra,Rain,City Road,Car,Brake Failure,Minor,1
+643,A0644,2024-04-03,17:49,Mumbai,Maharashtra,Clear,City Road,Auto,Slippery Road,Minor,2
+644,A0645,2024-05-03,19:14,Pune,Maharashtra,Clear,Highway,Auto,Brake Failure,Serious,1
+645,A0646,2024-05-24,10:31,Pune,Maharashtra,Fog,City Road,Auto,Distraction,Minor,1
+646,A0647,2024-05-30,14:51,Chennai,Tamil Nadu,Clear,Highway,Car,Distraction,Minor,1
+647,A0648,2024-01-25,13:02,Bangalore,Karnataka,Rain,City Road,Truck,Low Visibility,Minor,2
+648,A0649,2024-04-09,00:36,Kolkata,West Bengal,Rain,City Road,Auto,Distraction,Minor,1
+649,A0650,2024-04-19,22:16,Mumbai,Maharashtra,Fog,City Road,Car,Over-speeding,Serious,4
+650,A0651,2024-01-18,08:05,Bangalore,Karnataka,Rain,Highway,Car,Drunk Driving,Minor,2
+651,A0652,2024-03-07,03:01,Bangalore,Karnataka,Clear,Highway,Auto,Over-speeding,Fatal,2
+652,A0653,2024-05-27,20:55,Kolkata,West Bengal,Fog,City Road,Car,Low Visibility,Minor,1
+653,A0654,2024-05-06,16:06,Chennai,Tamil Nadu,Rain,Highway,Auto,Distraction,Minor,2
+654,A0655,2024-02-05,22:37,Pune,Maharashtra,Clear,City Road,Auto,Unknown,Serious,3
+655,A0656,2024-05-30,16:07,Pune,Maharashtra,Clear,City Road,Bike,Distraction,Minor,2
+656,A0657,2024-03-08,20:10,Kolkata,West Bengal,Rain,Highway,Auto,Distraction,Serious,2
+657,A0658,2024-03-30,10:49,Mumbai,Maharashtra,Clear,Highway,Bike,Drunk Driving,Minor,2
+658,A0659,2024-05-08,14:55,Pune,Maharashtra,Fog,Highway,Auto,Low Visibility,Minor,2
+659,A0660,2024-05-16,15:39,Delhi,Delhi,Clear,City Road,Truck,Distraction,Minor,2
+660,A0661,2024-05-16,21:26,Chennai,Tamil Nadu,Rain,City Road,Auto,Drunk Driving,Serious,1
+661,A0662,2024-06-27,13:12,Hyderabad,Telangana,Fog,City Road,Bike,Low Visibility,Serious,1
+662,A0663,2024-03-16,06:09,Delhi,Delhi,Clear,City Road,Car,Brake Failure,Minor,2
+663,A0664,2024-05-28,16:43,Bangalore,Karnataka,Clear,Highway,Car,Distraction,Minor,2
+664,A0665,2024-02-11,14:59,Hyderabad,Telangana,Fog,Unknown,Bike,Distraction,Minor,1
+665,A0666,2024-06-11,21:16,Bangalore,Karnataka,Fog,City Road,Truck,Drunk Driving,Minor,1
+666,A0667,2024-01-27,09:43,Bangalore,Karnataka,Fog,City Road,Auto,Distraction,Fatal,5
+667,A0668,2024-03-27,11:36,Delhi,Delhi,Clear,Highway,Auto,Unknown,Minor,2
+668,A0669,2024-05-05,13:25,Kolkata,West Bengal,Fog,Highway,Car,Low Visibility,Minor,1
+669,A0670,2024-01-12,00:29,Delhi,Delhi,Fog,Highway,Truck,Low Visibility,Minor,1
+670,A0671,2024-04-08,01:32,Hyderabad,Telangana,Clear,City Road,Auto,Drunk Driving,Minor,2
+671,A0672,2024-02-26,16:33,Delhi,Delhi,Clear,City Road,Truck,Low Visibility,Fatal,1
+672,A0673,2024-05-18,07:50,Pune,Maharashtra,Rain,City Road,Auto,Slippery Road,Serious,3
+673,A0674,2024-02-05,17:35,Mumbai,Maharashtra,Clear,Highway,Truck,Slippery Road,Minor,2
+674,A0675,2024-05-03,11:29,Bangalore,Karnataka,Clear,Unknown,Truck,Slippery Road,Minor,1
+675,A0676,2024-04-25,00:47,Hyderabad,Telangana,Rain,Unknown,Auto,Over-speeding,Serious,3
+676,A0677,2024-03-30,08:13,Delhi,Delhi,Rain,City Road,Bike,Unknown,Serious,2
+677,A0678,2024-04-15,12:47,Mumbai,Maharashtra,Fog,Highway,Car,Over-speeding,Serious,3
+678,A0679,2024-02-24,02:38,Kolkata,West Bengal,Rain,City Road,Auto,Slippery Road,Minor,1
+679,A0680,2024-05-31,23:42,Pune,Maharashtra,Fog,City Road,Auto,Slippery Road,Minor,2
+680,A0681,2024-06-19,05:42,Pune,Maharashtra,Rain,City Road,Truck,Low Visibility,Minor,2
+681,A0682,2024-03-10,09:14,Chennai,Tamil Nadu,Clear,Highway,Truck,Low Visibility,Serious,4
+682,A0683,2024-03-22,00:45,Mumbai,Maharashtra,Fog,Highway,Auto,Distraction,Minor,2
+683,A0684,2024-04-27,22:23,Mumbai,Maharashtra,Rain,Highway,Bike,Brake Failure,Minor,2
+684,A0685,2024-01-19,12:25,Hyderabad,Telangana,Clear,City Road,Car,Low Visibility,Minor,1
+685,A0686,2024-03-05,01:56,Kolkata,West Bengal,Fog,Highway,Bike,Slippery Road,Minor,2
+686,A0687,2024-01-13,20:56,Hyderabad,Telangana,Clear,City Road,Car,Drunk Driving,Serious,4
+687,A0688,2024-03-09,18:53,Pune,Maharashtra,Rain,Highway,Bike,Over-speeding,Minor,2
+688,A0689,2024-03-21,04:33,Pune,Maharashtra,Clear,Highway,Bike,Distraction,Minor,1
+689,A0690,2024-04-24,15:21,Kolkata,West Bengal,Fog,Highway,Auto,Slippery Road,Serious,1
+690,A0691,2024-04-26,23:21,Delhi,Delhi,Clear,Highway,Truck,Distraction,Minor,1
+691,A0692,2024-04-17,10:07,Bangalore,Karnataka,Clear,Highway,Car,Drunk Driving,Minor,2
+692,A0693,2024-05-27,23:26,Kolkata,West Bengal,Rain,City Road,Car,Over-speeding,Minor,1
+693,A0694,2024-02-13,01:43,Bangalore,Karnataka,Clear,City Road,Truck,Low Visibility,Minor,2
+694,A0695,2024-01-04,21:44,Chennai,Tamil Nadu,Fog,Highway,Auto,Brake Failure,Minor,1
+695,A0696,2024-06-20,22:16,Kolkata,West Bengal,Clear,City Road,Truck,Brake Failure,Minor,1
+696,A0697,2024-03-07,07:57,Kolkata,West Bengal,Clear,Highway,Bike,Slippery Road,Fatal,1
+697,A0698,2024-04-28,08:10,Bangalore,Karnataka,Rain,Highway,Car,Drunk Driving,Minor,2
+698,A0699,2024-05-26,05:38,Kolkata,West Bengal,Fog,City Road,Bike,Over-speeding,Serious,1
+699,A0700,2024-04-26,19:04,Hyderabad,Telangana,Clear,Highway,Bike,Slippery Road,Minor,1
+700,A0701,2024-06-27,01:02,Kolkata,West Bengal,Fog,Highway,Auto,Distraction,Minor,2
+701,A0702,2024-06-21,11:46,Mumbai,Maharashtra,Fog,Highway,Truck,Low Visibility,Minor,1
+702,A0703,2024-03-09,20:21,Kolkata,West Bengal,Rain,City Road,Truck,Slippery Road,Minor,2
+703,A0704,2024-02-01,11:46,Bangalore,Karnataka,Fog,City Road,Bike,Low Visibility,Minor,2
+704,A0705,2024-02-22,19:27,Kolkata,West Bengal,Rain,City Road,Bike,Drunk Driving,Serious,1
+705,A0706,2024-04-16,08:55,Hyderabad,Telangana,Rain,Highway,Car,Brake Failure,Fatal,5
+706,A0707,2024-03-14,15:41,Chennai,Tamil Nadu,Fog,City Road,Bike,Distraction,Serious,3
+707,A0708,2024-01-11,16:50,Kolkata,West Bengal,Rain,Highway,Bike,Brake Failure,Fatal,5
+708,A0709,2024-06-04,07:27,Hyderabad,Telangana,Rain,Highway,Auto,Slippery Road,Serious,1
+709,A0710,2024-05-31,08:22,Hyderabad,Telangana,Fog,Highway,Bike,Unknown,Minor,2
+710,A0711,2024-06-03,06:00,Bangalore,Karnataka,Rain,Highway,Car,Brake Failure,Serious,4
+711,A0712,2024-03-22,06:25,Bangalore,Karnataka,Clear,City Road,Bike,Distraction,Minor,2
+712,A0713,2024-06-02,04:26,Bangalore,Karnataka,Fog,Unknown,Auto,Distraction,Minor,1
+713,A0714,2024-03-01,22:17,Pune,Maharashtra,Clear,City Road,Bike,Slippery Road,Minor,2
+714,A0715,2024-03-28,23:18,Chennai,Tamil Nadu,Fog,Highway,Truck,Low Visibility,Fatal,3
+715,A0716,2024-03-25,04:14,Hyderabad,Telangana,Rain,City Road,Auto,Over-speeding,Minor,2
+716,A0717,2024-05-09,00:37,Chennai,Tamil Nadu,Clear,Highway,Auto,Drunk Driving,Serious,2
+717,A0718,2024-04-27,18:38,Chennai,Tamil Nadu,Rain,City Road,Car,Distraction,Serious,2
+718,A0719,2024-05-23,13:17,Pune,Maharashtra,Clear,Highway,Truck,Brake Failure,Minor,2
+719,A0720,2024-01-09,05:24,Pune,Maharashtra,Fog,City Road,Truck,Brake Failure,Fatal,1
+720,A0721,2024-04-25,08:58,Bangalore,Karnataka,Rain,City Road,Auto,Brake Failure,Minor,1
+721,A0722,2024-04-04,19:39,Hyderabad,Telangana,Clear,Highway,Bike,Slippery Road,Serious,3
+722,A0723,2024-05-22,08:56,Hyderabad,Telangana,Fog,Highway,Car,Drunk Driving,Serious,5
+723,A0724,2024-03-30,17:13,Delhi,Delhi,Rain,Highway,Bike,Distraction,Minor,2
+724,A0725,2024-03-23,17:52,Pune,Maharashtra,Rain,Highway,Auto,Over-speeding,Minor,2
+725,A0726,2024-05-15,11:19,Chennai,Tamil Nadu,Rain,City Road,Bike,Low Visibility,Serious,4
+726,A0727,2024-05-27,07:01,Delhi,Delhi,Rain,City Road,Auto,Brake Failure,Fatal,5
+727,A0728,2024-04-20,03:17,Mumbai,Maharashtra,Rain,City Road,Auto,Unknown,Serious,3
+728,A0729,2024-05-19,02:21,Chennai,Tamil Nadu,Rain,Highway,Bike,Drunk Driving,Serious,5
+729,A0730,2024-01-10,17:16,Mumbai,Maharashtra,Fog,Highway,Auto,Distraction,Fatal,1
+730,A0731,2024-02-18,19:26,Mumbai,Maharashtra,Fog,Highway,Truck,Slippery Road,Minor,1
+731,A0732,2024-03-11,09:40,Pune,Maharashtra,Clear,Highway,Bike,Distraction,Serious,2
+732,A0733,2024-03-21,00:27,Delhi,Delhi,Fog,Highway,Truck,Over-speeding,Minor,1
+733,A0734,2024-02-02,05:35,Delhi,Delhi,Fog,City Road,Car,Drunk Driving,Minor,1
+734,A0735,2024-03-30,21:27,Mumbai,Maharashtra,Rain,City Road,Car,Brake Failure,Minor,2
+735,A0736,2024-05-03,01:42,Mumbai,Maharashtra,Fog,City Road,Truck,Distraction,Serious,1
+736,A0737,2024-06-09,02:04,Pune,Maharashtra,Fog,Highway,Auto,Slippery Road,Minor,2
+737,A0738,2024-04-06,02:50,Kolkata,West Bengal,Rain,Highway,Truck,Brake Failure,Serious,1
+738,A0739,2024-06-04,07:59,Chennai,Tamil Nadu,Rain,Highway,Auto,Over-speeding,Serious,2
+739,A0740,2024-04-07,09:48,Kolkata,West Bengal,Rain,Highway,Car,Over-speeding,Serious,2
+740,A0741,2024-02-05,16:28,Delhi,Delhi,Clear,City Road,Auto,Slippery Road,Minor,1
+741,A0742,2024-05-07,19:58,Pune,Maharashtra,Rain,City Road,Car,Unknown,Minor,1
+742,A0743,2024-03-28,14:40,Pune,Maharashtra,Fog,Highway,Auto,Low Visibility,Minor,2
+743,A0744,2024-04-28,12:50,Chennai,Tamil Nadu,Rain,City Road,Car,Over-speeding,Minor,2
+744,A0745,2024-03-30,12:41,Chennai,Tamil Nadu,Fog,Highway,Bike,Drunk Driving,Minor,1
+745,A0746,2024-02-16,21:53,Chennai,Tamil Nadu,Fog,Highway,Truck,Low Visibility,Minor,2
+746,A0747,2024-01-15,21:17,Mumbai,Maharashtra,Clear,City Road,Truck,Drunk Driving,Minor,1
+747,A0748,2024-05-14,23:27,Hyderabad,Telangana,Fog,City Road,Bike,Unknown,Fatal,2
+748,A0749,2024-06-17,17:42,Bangalore,Karnataka,Fog,Highway,Auto,Slippery Road,Minor,2
+749,A0750,2024-04-27,02:54,Kolkata,West Bengal,Fog,Highway,Truck,Brake Failure,Minor,1
+750,A0751,2024-03-12,16:52,Mumbai,Maharashtra,Fog,City Road,Truck,Low Visibility,Serious,5
+751,A0752,2024-04-13,17:06,Bangalore,Karnataka,Clear,City Road,Bike,Over-speeding,Minor,1
+752,A0753,2024-04-09,19:18,Mumbai,Maharashtra,Fog,Highway,Truck,Drunk Driving,Minor,2
+753,A0754,2024-03-06,09:43,Delhi,Delhi,Clear,Highway,Auto,Distraction,Minor,2
+754,A0755,2024-03-10,07:49,Delhi,Delhi,Fog,City Road,Auto,Slippery Road,Minor,1
+755,A0756,2024-02-21,08:25,Kolkata,West Bengal,Fog,City Road,Bike,Drunk Driving,Minor,1
+756,A0757,2024-05-23,05:42,Hyderabad,Telangana,Fog,Highway,Car,Over-speeding,Minor,1
+757,A0758,2024-01-02,07:03,Mumbai,Maharashtra,Rain,City Road,Car,Slippery Road,Fatal,1
+758,A0759,2024-01-16,05:07,Mumbai,Maharashtra,Clear,City Road,Truck,Slippery Road,Minor,2
+759,A0760,2024-05-06,10:40,Hyderabad,Telangana,Clear,Highway,Truck,Low Visibility,Serious,3
+760,A0761,2024-05-25,00:40,Delhi,Delhi,Fog,City Road,Auto,Brake Failure,Minor,2
+761,A0762,2024-05-04,01:59,Hyderabad,Telangana,Clear,Highway,Truck,Distraction,Minor,1
+762,A0763,2024-03-15,14:29,Bangalore,Karnataka,Rain,City Road,Car,Low Visibility,Serious,4
+763,A0764,2024-04-12,22:19,Mumbai,Maharashtra,Fog,Highway,Auto,Over-speeding,Minor,1
+764,A0765,2024-04-26,14:12,Pune,Maharashtra,Clear,Highway,Car,Brake Failure,Minor,2
+765,A0766,2024-01-14,00:58,Pune,Maharashtra,Rain,Highway,Auto,Drunk Driving,Minor,2
+766,A0767,2024-01-26,09:03,Bangalore,Karnataka,Rain,Highway,Car,Slippery Road,Minor,1
+767,A0768,2024-03-08,00:57,Chennai,Tamil Nadu,Fog,Highway,Car,Brake Failure,Minor,1
+768,A0769,2024-01-01,13:25,Hyderabad,Telangana,Fog,Highway,Auto,Low Visibility,Minor,1
+769,A0770,2024-06-06,15:40,Hyderabad,Telangana,Fog,City Road,Bike,Over-speeding,Minor,2
+770,A0771,2024-06-18,03:19,Mumbai,Maharashtra,Fog,Highway,Auto,Brake Failure,Serious,2
+771,A0772,2024-05-07,17:10,Delhi,Delhi,Fog,City Road,Car,Distraction,Minor,2
+772,A0773,2024-05-14,11:07,Bangalore,Karnataka,Fog,Highway,Truck,Low Visibility,Fatal,2
+773,A0774,2024-01-22,09:51,Bangalore,Karnataka,Rain,City Road,Bike,Brake Failure,Minor,1
+774,A0775,2024-06-04,04:52,Chennai,Tamil Nadu,Rain,City Road,Auto,Low Visibility,Fatal,1
+775,A0776,2024-02-19,03:42,Pune,Maharashtra,Clear,City Road,Car,Brake Failure,Minor,1
+776,A0777,2024-02-19,18:06,Pune,Maharashtra,Fog,City Road,Auto,Over-speeding,Minor,1
+777,A0778,2024-06-06,16:47,Mumbai,Maharashtra,Clear,City Road,Car,Slippery Road,Serious,4
+778,A0779,2024-02-21,10:35,Bangalore,Karnataka,Fog,City Road,Car,Over-speeding,Minor,1
+779,A0780,2024-02-09,01:56,Hyderabad,Telangana,Fog,Highway,Bike,Drunk Driving,Minor,2
+780,A0781,2024-03-01,14:02,Chennai,Tamil Nadu,Rain,Unknown,Auto,Drunk Driving,Serious,5
+781,A0782,2024-03-09,01:20,Mumbai,Maharashtra,Fog,Highway,Bike,Brake Failure,Fatal,5
+782,A0783,2024-05-31,14:33,Hyderabad,Telangana,Clear,City Road,Truck,Low Visibility,Fatal,2
+783,A0784,2024-05-23,16:33,Pune,Maharashtra,Fog,Highway,Auto,Brake Failure,Serious,4
+784,A0785,2024-04-29,08:54,Mumbai,Maharashtra,Rain,Highway,Auto,Over-speeding,Minor,1
+785,A0786,2024-04-05,17:35,Chennai,Tamil Nadu,Clear,Highway,Car,Over-speeding,Minor,2
+786,A0787,2024-01-27,23:47,Delhi,Delhi,Rain,City Road,Truck,Low Visibility,Minor,1
+787,A0788,2024-05-15,09:20,Bangalore,Karnataka,Clear,City Road,Truck,Drunk Driving,Serious,2
+788,A0789,2024-03-14,00:00,Chennai,Tamil Nadu,Fog,City Road,Bike,Unknown,Minor,1
+789,A0790,2024-05-04,06:58,Pune,Maharashtra,Clear,Highway,Auto,Brake Failure,Minor,2
+790,A0791,2024-01-22,02:59,Bangalore,Karnataka,Fog,Highway,Car,Low Visibility,Serious,4
+791,A0792,2024-03-14,07:04,Pune,Maharashtra,Clear,City Road,Car,Slippery Road,Minor,2
+792,A0793,2024-03-24,06:18,Pune,Maharashtra,Rain,Highway,Bike,Slippery Road,Minor,2
+793,A0794,2024-06-27,15:23,Bangalore,Karnataka,Clear,Highway,Car,Distraction,Serious,5
+794,A0795,2024-05-09,08:36,Mumbai,Maharashtra,Rain,Highway,Auto,Over-speeding,Serious,3
+795,A0796,2024-01-01,07:37,Delhi,Delhi,Clear,Highway,Truck,Distraction,Fatal,4
+796,A0797,2024-05-23,20:02,Hyderabad,Telangana,Fog,Highway,Truck,Over-speeding,Minor,2
+797,A0798,2024-01-07,23:40,Delhi,Delhi,Clear,Highway,Truck,Distraction,Minor,2
+798,A0799,2024-06-07,04:14,Delhi,Delhi,Rain,Highway,Truck,Distraction,Minor,1
+799,A0800,2024-02-03,08:01,Chennai,Tamil Nadu,Fog,City Road,Car,Drunk Driving,Serious,5
+800,A0801,2024-03-21,02:46,Bangalore,Karnataka,Fog,Highway,Car,Slippery Road,Serious,5
+801,A0802,2024-01-05,13:47,Kolkata,West Bengal,Rain,Highway,Truck,Slippery Road,Minor,1
+802,A0803,2024-03-22,13:35,Mumbai,Maharashtra,Clear,City Road,Auto,Over-speeding,Minor,1
+803,A0804,2024-06-19,18:56,Bangalore,Karnataka,Rain,City Road,Bike,Distraction,Minor,1
+804,A0805,2024-05-17,13:16,Hyderabad,Telangana,Rain,Highway,Truck,Over-speeding,Minor,1
+805,A0806,2024-03-25,01:03,Mumbai,Maharashtra,Clear,Highway,Auto,Low Visibility,Minor,1
+806,A0807,2024-01-27,20:40,Bangalore,Karnataka,Fog,City Road,Car,Slippery Road,Fatal,3
+807,A0808,2024-06-12,10:05,Pune,Maharashtra,Clear,City Road,Car,Drunk Driving,Minor,2
+808,A0809,2024-02-15,00:13,Chennai,Tamil Nadu,Rain,Highway,Auto,Drunk Driving,Serious,1
+809,A0810,2024-02-26,04:16,Delhi,Delhi,Rain,Highway,Truck,Brake Failure,Serious,5
+810,A0811,2024-06-23,08:08,Mumbai,Maharashtra,Rain,City Road,Bike,Distraction,Minor,1
+811,A0812,2024-02-16,18:40,Delhi,Delhi,Clear,Highway,Auto,Brake Failure,Minor,1
+812,A0813,2024-06-08,22:42,Bangalore,Karnataka,Rain,Highway,Truck,Brake Failure,Fatal,4
+813,A0814,2024-06-11,11:24,Mumbai,Maharashtra,Fog,City Road,Bike,Drunk Driving,Minor,1
+814,A0815,2024-04-20,00:34,Kolkata,West Bengal,Clear,City Road,Bike,Low Visibility,Fatal,5
+815,A0816,2024-01-08,06:30,Bangalore,Karnataka,Rain,Highway,Bike,Drunk Driving,Serious,2
+816,A0817,2024-06-19,23:10,Pune,Maharashtra,Clear,Highway,Truck,Slippery Road,Fatal,2
+817,A0818,2024-04-21,20:03,Hyderabad,Telangana,Rain,Highway,Truck,Unknown,Minor,1
+818,A0819,2024-06-28,23:34,Kolkata,West Bengal,Rain,Highway,Auto,Unknown,Minor,1
+819,A0820,2024-01-09,12:59,Chennai,Tamil Nadu,Fog,Highway,Bike,Brake Failure,Minor,2
+820,A0821,2024-04-13,11:23,Hyderabad,Telangana,Clear,Highway,Car,Distraction,Minor,1
+821,A0822,2024-06-04,12:22,Mumbai,Maharashtra,Clear,City Road,Auto,Distraction,Serious,5
+822,A0823,2024-01-24,14:13,Mumbai,Maharashtra,Rain,City Road,Truck,Brake Failure,Minor,1
+823,A0824,2024-02-11,09:26,Hyderabad,Telangana,Rain,Highway,Truck,Distraction,Minor,2
+824,A0825,2024-04-05,21:17,Chennai,Tamil Nadu,Rain,City Road,Bike,Over-speeding,Serious,4
+825,A0826,2024-01-01,03:05,Delhi,Delhi,Fog,City Road,Car,Slippery Road,Fatal,4
+826,A0827,2024-03-23,00:58,Delhi,Delhi,Rain,City Road,Bike,Drunk Driving,Serious,4
+827,A0828,2024-06-13,14:10,Pune,Maharashtra,Rain,City Road,Truck,Distraction,Minor,2
+828,A0829,2024-05-11,09:26,Pune,Maharashtra,Rain,City Road,Car,Slippery Road,Serious,3
+829,A0830,2024-03-26,05:13,Delhi,Delhi,Rain,Highway,Truck,Over-speeding,Minor,2
+830,A0831,2024-02-16,05:18,Bangalore,Karnataka,Rain,Unknown,Truck,Distraction,Minor,1
+831,A0832,2024-01-12,21:41,Bangalore,Karnataka,Clear,Highway,Auto,Slippery Road,Serious,2
+832,A0833,2024-03-10,20:35,Pune,Maharashtra,Fog,Unknown,Bike,Over-speeding,Minor,1
+833,A0834,2024-01-05,13:31,Kolkata,West Bengal,Fog,City Road,Auto,Over-speeding,Minor,1
+834,A0835,2024-06-07,02:58,Kolkata,West Bengal,Rain,Highway,Car,Low Visibility,Minor,1
+835,A0836,2024-01-29,02:35,Delhi,Delhi,Rain,City Road,Bike,Drunk Driving,Serious,5
+836,A0837,2024-05-16,04:14,Mumbai,Maharashtra,Clear,Unknown,Car,Over-speeding,Fatal,4
+837,A0838,2024-06-22,13:51,Kolkata,West Bengal,Rain,City Road,Bike,Slippery Road,Serious,3
+838,A0839,2024-01-22,16:09,Chennai,Tamil Nadu,Fog,City Road,Truck,Distraction,Minor,2
+839,A0840,2024-01-14,18:41,Pune,Maharashtra,Rain,City Road,Bike,Drunk Driving,Fatal,5
+840,A0841,2024-04-12,01:01,Kolkata,West Bengal,Fog,Unknown,Bike,Over-speeding,Minor,1
+841,A0842,2024-03-14,07:57,Delhi,Delhi,Clear,City Road,Car,Distraction,Minor,1
+842,A0843,2024-04-24,10:35,Delhi,Delhi,Fog,City Road,Truck,Brake Failure,Minor,2
+843,A0844,2024-04-01,11:01,Hyderabad,Telangana,Clear,City Road,Car,Over-speeding,Minor,2
+844,A0845,2024-05-27,23:25,Hyderabad,Telangana,Fog,Highway,Truck,Brake Failure,Minor,2
+845,A0846,2024-05-15,07:20,Kolkata,West Bengal,Rain,Highway,Auto,Unknown,Minor,1
+846,A0847,2024-04-12,17:22,Pune,Maharashtra,Rain,Highway,Truck,Low Visibility,Serious,2
+847,A0848,2024-05-16,07:51,Mumbai,Maharashtra,Rain,Highway,Truck,Over-speeding,Minor,1
+848,A0849,2024-03-25,09:20,Mumbai,Maharashtra,Rain,City Road,Car,Low Visibility,Fatal,4
+849,A0850,2024-05-22,18:17,Hyderabad,Telangana,Clear,Highway,Auto,Over-speeding,Fatal,3
+850,A0851,2024-05-05,10:12,Chennai,Tamil Nadu,Clear,City Road,Bike,Distraction,Serious,1
+851,A0852,2024-02-10,07:26,Bangalore,Karnataka,Rain,Highway,Truck,Brake Failure,Serious,5
+852,A0853,2024-01-11,08:08,Delhi,Delhi,Clear,Highway,Truck,Distraction,Serious,5
+853,A0854,2024-05-23,17:29,Mumbai,Maharashtra,Clear,City Road,Car,Unknown,Minor,1
+854,A0855,2024-04-06,10:53,Kolkata,West Bengal,Rain,City Road,Bike,Unknown,Minor,1
+855,A0856,2024-05-30,04:33,Hyderabad,Telangana,Rain,City Road,Bike,Low Visibility,Serious,3
+856,A0857,2024-04-14,06:31,Delhi,Delhi,Fog,Highway,Auto,Drunk Driving,Minor,2
+857,A0858,2024-03-01,08:50,Delhi,Delhi,Clear,City Road,Auto,Low Visibility,Minor,2
+858,A0859,2024-03-20,06:08,Mumbai,Maharashtra,Clear,Highway,Truck,Over-speeding,Fatal,4
+859,A0860,2024-06-22,04:13,Mumbai,Maharashtra,Rain,City Road,Auto,Drunk Driving,Minor,1
+860,A0861,2024-06-01,16:48,Mumbai,Maharashtra,Clear,Highway,Auto,Unknown,Minor,2
+861,A0862,2024-05-09,04:08,Kolkata,West Bengal,Rain,Unknown,Car,Drunk Driving,Serious,5
+862,A0863,2024-06-28,14:51,Mumbai,Maharashtra,Fog,Highway,Bike,Drunk Driving,Serious,1
+863,A0864,2024-05-28,23:16,Pune,Maharashtra,Clear,City Road,Bike,Brake Failure,Minor,2
+864,A0865,2024-05-03,18:20,Chennai,Tamil Nadu,Rain,City Road,Truck,Slippery Road,Serious,3
+865,A0866,2024-01-25,08:26,Bangalore,Karnataka,Rain,Highway,Auto,Slippery Road,Serious,3
+866,A0867,2024-05-27,16:08,Delhi,Delhi,Fog,City Road,Bike,Distraction,Minor,2
+867,A0868,2024-06-08,07:53,Delhi,Delhi,Fog,City Road,Auto,Over-speeding,Fatal,3
+868,A0869,2024-06-02,14:55,Hyderabad,Telangana,Clear,Highway,Bike,Over-speeding,Minor,2
+869,A0870,2024-04-06,20:57,Chennai,Tamil Nadu,Clear,Highway,Car,Slippery Road,Minor,1
+870,A0871,2024-03-03,13:27,Chennai,Tamil Nadu,Fog,Unknown,Car,Distraction,Minor,2
+871,A0872,2024-01-21,05:24,Delhi,Delhi,Clear,Highway,Truck,Over-speeding,Minor,2
+872,A0873,2024-02-27,21:03,Delhi,Delhi,Clear,Highway,Car,Distraction,Minor,2
+873,A0874,2024-03-01,11:36,Delhi,Delhi,Fog,City Road,Car,Distraction,Minor,2
+874,A0875,2024-04-20,16:32,Bangalore,Karnataka,Clear,City Road,Truck,Drunk Driving,Serious,1
+875,A0876,2024-01-17,00:27,Hyderabad,Telangana,Fog,City Road,Car,Slippery Road,Serious,1
+876,A0877,2024-03-23,08:06,Delhi,Delhi,Clear,City Road,Truck,Over-speeding,Minor,2
+877,A0878,2024-03-08,20:14,Kolkata,West Bengal,Rain,City Road,Auto,Unknown,Minor,1
+878,A0879,2024-03-27,04:55,Chennai,Tamil Nadu,Rain,Highway,Car,Distraction,Minor,2
+879,A0880,2024-05-03,07:36,Bangalore,Karnataka,Rain,Unknown,Auto,Brake Failure,Fatal,1
+880,A0881,2024-04-20,10:59,Kolkata,West Bengal,Fog,City Road,Bike,Drunk Driving,Minor,1
+881,A0882,2024-02-27,09:09,Kolkata,West Bengal,Clear,Highway,Bike,Brake Failure,Minor,1
+882,A0883,2024-04-12,21:12,Mumbai,Maharashtra,Clear,City Road,Car,Distraction,Serious,2
+883,A0884,2024-02-25,23:30,Mumbai,Maharashtra,Fog,City Road,Truck,Drunk Driving,Minor,2
+884,A0885,2024-05-03,21:04,Mumbai,Maharashtra,Fog,City Road,Car,Drunk Driving,Serious,4
+885,A0886,2024-02-14,08:25,Chennai,Tamil Nadu,Clear,Highway,Auto,Distraction,Minor,2
+886,A0887,2024-03-07,06:03,Mumbai,Maharashtra,Fog,City Road,Truck,Distraction,Fatal,5
+887,A0888,2024-04-02,06:17,Kolkata,West Bengal,Fog,Highway,Car,Brake Failure,Minor,2
+888,A0889,2024-04-20,21:30,Kolkata,West Bengal,Fog,Highway,Truck,Over-speeding,Minor,1
+889,A0890,2024-01-15,21:08,Hyderabad,Telangana,Rain,City Road,Car,Brake Failure,Minor,1
+890,A0891,2024-04-10,05:18,Pune,Maharashtra,Fog,Highway,Car,Low Visibility,Serious,3
+891,A0892,2024-05-06,12:26,Kolkata,West Bengal,Fog,City Road,Bike,Slippery Road,Serious,2
+892,A0893,2024-04-17,07:42,Hyderabad,Telangana,Rain,Highway,Bike,Distraction,Minor,2
+893,A0894,2024-03-24,02:02,Mumbai,Maharashtra,Rain,City Road,Car,Distraction,Minor,1
+894,A0895,2024-01-03,01:55,Delhi,Delhi,Clear,City Road,Truck,Unknown,Fatal,2
+895,A0896,2024-06-15,18:23,Kolkata,West Bengal,Fog,City Road,Car,Low Visibility,Serious,2
+896,A0897,2024-04-16,10:13,Delhi,Delhi,Clear,City Road,Car,Slippery Road,Serious,5
+897,A0898,2024-01-13,20:32,Pune,Maharashtra,Rain,Highway,Auto,Over-speeding,Minor,1
+898,A0899,2024-05-08,09:25,Hyderabad,Telangana,Fog,Highway,Auto,Distraction,Minor,1
+899,A0900,2024-06-19,03:50,Bangalore,Karnataka,Clear,Highway,Truck,Low Visibility,Minor,2
+900,A0901,2024-06-15,05:28,Bangalore,Karnataka,Rain,Highway,Auto,Distraction,Serious,1
+901,A0902,2024-04-05,19:52,Pune,Maharashtra,Clear,City Road,Car,Unknown,Serious,5
+902,A0903,2024-01-02,22:48,Pune,Maharashtra,Rain,City Road,Auto,Distraction,Fatal,1
+903,A0904,2024-02-18,17:15,Delhi,Delhi,Rain,Highway,Truck,Unknown,Minor,1
+904,A0905,2024-02-05,15:46,Pune,Maharashtra,Clear,City Road,Car,Brake Failure,Minor,2
+905,A0906,2024-01-31,10:31,Mumbai,Maharashtra,Fog,City Road,Car,Drunk Driving,Fatal,5
+906,A0907,2024-04-12,02:57,Hyderabad,Telangana,Clear,Highway,Auto,Over-speeding,Minor,2
+907,A0908,2024-04-12,00:49,Hyderabad,Telangana,Rain,Unknown,Car,Drunk Driving,Serious,1
+908,A0909,2024-01-08,14:27,Delhi,Delhi,Rain,City Road,Auto,Over-speeding,Minor,1
+909,A0910,2024-03-25,00:36,Kolkata,West Bengal,Fog,City Road,Auto,Over-speeding,Serious,5
+910,A0911,2024-02-06,11:42,Bangalore,Karnataka,Fog,Highway,Car,Slippery Road,Minor,1
+911,A0912,2024-03-05,20:06,Bangalore,Karnataka,Fog,Highway,Car,Slippery Road,Fatal,5
+912,A0913,2024-06-11,04:13,Kolkata,West Bengal,Fog,City Road,Truck,Slippery Road,Serious,2
+913,A0914,2024-04-23,15:36,Hyderabad,Telangana,Rain,City Road,Truck,Over-speeding,Minor,2
+914,A0915,2024-03-29,13:17,Delhi,Delhi,Clear,City Road,Car,Slippery Road,Fatal,4
+915,A0916,2024-01-11,20:27,Kolkata,West Bengal,Fog,City Road,Truck,Distraction,Minor,2
+916,A0917,2024-02-08,14:59,Bangalore,Karnataka,Fog,City Road,Truck,Distraction,Minor,2
+917,A0918,2024-06-29,05:27,Hyderabad,Telangana,Rain,City Road,Auto,Slippery Road,Minor,2
+918,A0919,2024-01-06,07:43,Delhi,Delhi,Fog,City Road,Auto,Drunk Driving,Minor,2
+919,A0920,2024-04-01,04:51,Hyderabad,Telangana,Clear,Highway,Auto,Brake Failure,Minor,1
+920,A0921,2024-06-03,03:12,Chennai,Tamil Nadu,Rain,City Road,Bike,Low Visibility,Serious,4
+921,A0922,2024-05-15,16:58,Hyderabad,Telangana,Fog,Highway,Auto,Distraction,Minor,1
+922,A0923,2024-04-10,11:24,Pune,Maharashtra,Fog,City Road,Truck,Unknown,Serious,2
+923,A0924,2024-03-22,21:55,Pune,Maharashtra,Rain,Highway,Car,Low Visibility,Minor,1
+924,A0925,2024-05-13,17:15,Hyderabad,Telangana,Clear,Highway,Truck,Low Visibility,Serious,5
+925,A0926,2024-04-24,04:57,Chennai,Tamil Nadu,Fog,Highway,Bike,Distraction,Minor,2
+926,A0927,2024-02-04,13:19,Hyderabad,Telangana,Clear,Highway,Truck,Low Visibility,Minor,1
+927,A0928,2024-02-27,00:27,Pune,Maharashtra,Clear,City Road,Auto,Drunk Driving,Serious,5
+928,A0929,2024-01-26,15:27,Bangalore,Karnataka,Fog,City Road,Car,Brake Failure,Minor,2
+929,A0930,2024-05-08,19:06,Kolkata,West Bengal,Rain,Highway,Truck,Over-speeding,Minor,2
+930,A0931,2024-01-03,22:19,Chennai,Tamil Nadu,Clear,City Road,Car,Over-speeding,Minor,2
+931,A0932,2024-05-01,17:45,Kolkata,West Bengal,Clear,Highway,Car,Over-speeding,Minor,2
+932,A0933,2024-04-05,10:00,Kolkata,West Bengal,Fog,City Road,Truck,Brake Failure,Fatal,4
+933,A0934,2024-03-24,14:19,Pune,Maharashtra,Clear,City Road,Bike,Slippery Road,Fatal,1
+934,A0935,2024-05-27,05:14,Chennai,Tamil Nadu,Rain,City Road,Auto,Brake Failure,Fatal,2
+935,A0936,2024-02-22,21:01,Bangalore,Karnataka,Fog,City Road,Bike,Distraction,Minor,2
+936,A0937,2024-02-17,01:49,Pune,Maharashtra,Rain,Highway,Truck,Distraction,Minor,2
+937,A0938,2024-01-08,16:18,Chennai,Tamil Nadu,Rain,Highway,Bike,Distraction,Serious,3
+938,A0939,2024-01-30,10:01,Mumbai,Maharashtra,Rain,Highway,Car,Low Visibility,Minor,1
+939,A0940,2024-05-19,23:41,Kolkata,West Bengal,Clear,City Road,Car,Drunk Driving,Minor,2
+940,A0941,2024-06-01,09:42,Hyderabad,Telangana,Rain,City Road,Truck,Slippery Road,Minor,2
+941,A0942,2024-02-09,03:30,Bangalore,Karnataka,Rain,Highway,Auto,Low Visibility,Serious,4
+942,A0943,2024-05-19,03:47,Hyderabad,Telangana,Rain,City Road,Car,Slippery Road,Minor,2
+943,A0944,2024-05-29,20:44,Mumbai,Maharashtra,Fog,Highway,Truck,Brake Failure,Minor,2
+944,A0945,2024-02-20,04:02,Kolkata,West Bengal,Clear,Highway,Bike,Brake Failure,Serious,2
+945,A0946,2024-02-15,13:37,Chennai,Tamil Nadu,Clear,Unknown,Car,Over-speeding,Serious,1
+946,A0947,2024-05-01,07:03,Bangalore,Karnataka,Clear,City Road,Auto,Drunk Driving,Minor,1
+947,A0948,2024-01-05,05:38,Pune,Maharashtra,Clear,City Road,Auto,Brake Failure,Minor,2
+948,A0949,2024-03-25,03:16,Chennai,Tamil Nadu,Rain,City Road,Car,Distraction,Minor,2
+949,A0950,2024-01-19,20:36,Hyderabad,Telangana,Clear,Highway,Truck,Slippery Road,Serious,4
+950,A0951,2024-03-22,15:57,Delhi,Delhi,Rain,Unknown,Bike,Drunk Driving,Minor,2
+951,A0952,2024-06-03,15:51,Pune,Maharashtra,Rain,City Road,Car,Slippery Road,Serious,2
+952,A0953,2024-05-08,21:25,Delhi,Delhi,Rain,City Road,Bike,Over-speeding,Minor,1
+953,A0954,2024-04-13,14:45,Kolkata,West Bengal,Clear,Highway,Car,Drunk Driving,Minor,1
+954,A0955,2024-03-17,02:58,Chennai,Tamil Nadu,Clear,City Road,Auto,Over-speeding,Fatal,4
+955,A0956,2024-02-07,03:46,Hyderabad,Telangana,Rain,Highway,Auto,Drunk Driving,Minor,1
+956,A0957,2024-01-19,22:23,Hyderabad,Telangana,Clear,Unknown,Car,Over-speeding,Minor,2
+957,A0958,2024-02-17,20:11,Bangalore,Karnataka,Rain,City Road,Car,Over-speeding,Serious,5
+958,A0959,2024-05-27,16:57,Delhi,Delhi,Fog,Highway,Bike,Low Visibility,Minor,1
+959,A0960,2024-02-20,21:31,Bangalore,Karnataka,Rain,City Road,Bike,Distraction,Minor,2
+960,A0961,2024-06-04,09:49,Kolkata,West Bengal,Rain,City Road,Bike,Slippery Road,Minor,1
+961,A0962,2024-06-15,03:17,Kolkata,West Bengal,Fog,Highway,Car,Brake Failure,Serious,5
+962,A0963,2024-05-03,21:28,Kolkata,West Bengal,Clear,Highway,Auto,Slippery Road,Fatal,4
+963,A0964,2024-04-21,02:49,Bangalore,Karnataka,Rain,City Road,Truck,Low Visibility,Fatal,4
+964,A0965,2024-05-10,02:51,Pune,Maharashtra,Clear,City Road,Auto,Distraction,Fatal,5
+965,A0966,2024-03-16,21:06,Mumbai,Maharashtra,Rain,City Road,Car,Low Visibility,Minor,2
+966,A0967,2024-02-16,03:05,Kolkata,West Bengal,Fog,Highway,Truck,Low Visibility,Minor,2
+967,A0968,2024-01-16,13:39,Hyderabad,Telangana,Rain,City Road,Truck,Low Visibility,Serious,3
+968,A0969,2024-02-02,20:37,Hyderabad,Telangana,Rain,Highway,Truck,Brake Failure,Minor,1
+969,A0970,2024-01-09,19:49,Bangalore,Karnataka,Clear,Highway,Auto,Unknown,Serious,3
+970,A0971,2024-05-19,20:11,Delhi,Delhi,Rain,Highway,Truck,Low Visibility,Minor,2
+971,A0972,2024-05-17,10:33,Pune,Maharashtra,Fog,City Road,Truck,Over-speeding,Minor,2
+972,A0973,2024-01-01,10:47,Pune,Maharashtra,Rain,City Road,Bike,Distraction,Minor,2
+973,A0974,2024-01-01,06:40,Chennai,Tamil Nadu,Clear,City Road,Bike,Slippery Road,Minor,1
+974,A0975,2024-02-17,11:35,Delhi,Delhi,Fog,Highway,Bike,Distraction,Minor,2
+975,A0976,2024-05-18,12:38,Hyderabad,Telangana,Rain,Highway,Truck,Brake Failure,Fatal,2
+976,A0977,2024-02-28,02:27,Pune,Maharashtra,Rain,City Road,Truck,Brake Failure,Minor,1
+977,A0978,2024-05-09,20:35,Delhi,Delhi,Clear,Highway,Bike,Distraction,Serious,5
+978,A0979,2024-02-29,13:13,Kolkata,West Bengal,Rain,City Road,Bike,Over-speeding,Minor,1
+979,A0980,2024-03-23,07:40,Pune,Maharashtra,Fog,City Road,Bike,Low Visibility,Minor,2
+980,A0981,2024-01-26,02:31,Delhi,Delhi,Fog,Highway,Car,Distraction,Minor,1
+981,A0982,2024-03-03,05:40,Chennai,Tamil Nadu,Fog,Highway,Car,Over-speeding,Serious,4
+982,A0983,2024-02-28,12:08,Bangalore,Karnataka,Rain,Highway,Auto,Drunk Driving,Fatal,2
+983,A0984,2024-06-11,21:27,Mumbai,Maharashtra,Rain,Unknown,Truck,Slippery Road,Serious,1
+984,A0985,2024-05-30,10:04,Chennai,Tamil Nadu,Rain,City Road,Auto,Slippery Road,Fatal,3
+985,A0986,2024-03-22,12:21,Kolkata,West Bengal,Fog,Highway,Auto,Low Visibility,Minor,2
+986,A0987,2024-05-02,06:33,Delhi,Delhi,Clear,City Road,Car,Drunk Driving,Minor,1
+987,A0988,2024-05-04,08:29,Mumbai,Maharashtra,Rain,City Road,Bike,Brake Failure,Serious,5
+988,A0989,2024-01-24,01:37,Mumbai,Maharashtra,Clear,Highway,Car,Drunk Driving,Minor,1
+989,A0990,2024-06-26,09:54,Delhi,Delhi,Clear,City Road,Car,Over-speeding,Minor,1
+990,A0991,2024-03-27,09:29,Kolkata,West Bengal,Rain,Highway,Car,Distraction,Serious,4
+991,A0992,2024-03-23,08:48,Bangalore,Karnataka,Fog,City Road,Truck,Brake Failure,Minor,1
+992,A0993,2024-03-05,19:03,Kolkata,West Bengal,Clear,Highway,Bike,Drunk Driving,Minor,2
+993,A0994,2024-01-01,07:57,Chennai,Tamil Nadu,Fog,Highway,Auto,Brake Failure,Minor,2
+994,A0995,2024-06-05,02:23,Pune,Maharashtra,Clear,Highway,Car,Slippery Road,Minor,2
+995,A0996,2024-05-06,01:15,Bangalore,Karnataka,Clear,Highway,Auto,Distraction,Minor,2
+996,A0997,2024-05-08,04:07,Mumbai,Maharashtra,Rain,Highway,Car,Distraction,Minor,1
+997,A0998,2024-01-23,09:23,Mumbai,Maharashtra,Fog,Unknown,Car,Low Visibility,Serious,2
+998,A0999,2024-02-01,00:25,Bangalore,Karnataka,Rain,City Road,Car,Low Visibility,Minor,1
+999,A1000,2024-05-26,22:23,Pune,Maharashtra,Clear,City Road,Truck,Unknown,Fatal,2
+1000,A0096,2024-03-31,17:36,Bangalore,Karnataka,Fog,City Road,Car,Drunk Driving,Minor,2
+1001,A0360,2024-03-06,14:26,Pune,Maharashtra,Clear,City Road,Car,Slippery Road,Minor,1
+1002,A0287,2024-05-12,03:09,Bangalore,Karnataka,Rain,Highway,Bike,Low Visibility,Minor,2
+1003,A0140,2024-05-03,04:16,Delhi,Delhi,Fog,Highway,Car,Distraction,Minor,1
+1004,A0499,2024-01-11,16:15,Kolkata,West Bengal,Fog,City Road,Car,Distraction,Minor,2
+1005,A0847,2024-04-12,17:22,Pune,Maharashtra,Rain,Highway,Truck,Low Visibility,Serious,2
+1006,A0843,2024-04-24,10:35,Delhi,Delhi,Fog,City Road,Truck,Brake Failure,Minor,2
+1007,A0230,2024-05-23,23:03,Kolkata,West Bengal,Rain,City Road,Auto,Distraction,Minor,1
+1008,A0817,2024-06-19,23:10,Pune,Maharashtra,Clear,Highway,Truck,Slippery Road,Fatal,2
+1009,A0893,2024-04-17,07:42,Hyderabad,Telangana,Rain,Highway,Bike,Distraction,Minor,2
+1010,A0365,2024-02-11,18:14,Pune,Maharashtra,Fog,City Road,Truck,Distraction,Minor,1
+1011,A0745,2024-03-30,12:41,Chennai,Tamil Nadu,Fog,Highway,Bike,Drunk Driving,Minor,1
+1012,A0888,2024-04-02,06:17,Kolkata,West Bengal,Fog,Highway,Car,Brake Failure,Minor,2
+1013,A0400,2024-04-03,21:24,Delhi,Delhi,Clear,City Road,Truck,Brake Failure,Minor,1
+1014,A0700,2024-04-26,19:04,Hyderabad,Telangana,Clear,Highway,Bike,Slippery Road,Minor,1
+1015,A0146,2024-04-02,12:48,Mumbai,Maharashtra,Rain,City Road,Bike,Unknown,Minor,1
+1016,A0623,2024-04-01,04:18,Chennai,Tamil Nadu,Rain,City Road,Bike,Distraction,Serious,4
+1017,A0999,2024-02-01,00:25,Bangalore,Karnataka,Rain,City Road,Car,Low Visibility,Minor,1
+1018,A0579,2024-05-20,16:44,Hyderabad,Telangana,Fog,Highway,Auto,Drunk Driving,Minor,1
+1019,A0044,2024-04-01,23:29,Mumbai,Maharashtra,Fog,City Road,Bike,Over-speeding,Minor,2
+1020,A0011,2024-03-28,10:17,Pune,Maharashtra,Clear,City Road,Car,Distraction,Serious,1
+1021,A0301,2024-03-31,04:52,Pune,Maharashtra,Rain,Highway,Car,Slippery Road,Serious,3
+1022,A0154,2024-05-30,22:57,Bangalore,Karnataka,Rain,Highway,Bike,Distraction,Serious,1
+1023,A0771,2024-06-18,03:19,Mumbai,Maharashtra,Fog,Highway,Auto,Brake Failure,Serious,2
+1024,A0229,2024-04-26,09:36,Mumbai,Maharashtra,Rain,City Road,Bike,Unknown,Serious,1
+1025,A0802,2024-01-05,13:47,Kolkata,West Bengal,Rain,Highway,Truck,Slippery Road,Minor,1
+1026,A0853,2024-01-11,08:08,Delhi,Delhi,Clear,Highway,Truck,Distraction,Serious,5
+1027,A0810,2024-02-26,04:16,Delhi,Delhi,Rain,Highway,Truck,Brake Failure,Serious,5
+1028,A0832,2024-01-12,21:41,Bangalore,Karnataka,Clear,Highway,Auto,Slippery Road,Serious,2
+1029,A0331,2024-01-13,19:51,Delhi,Delhi,Rain,Highway,Car,Low Visibility,Minor,2
+1030,A0855,2024-04-06,10:53,Kolkata,West Bengal,Rain,City Road,Bike,Unknown,Minor,1
+1031,A0909,2024-01-08,14:27,Delhi,Delhi,Rain,City Road,Auto,Over-speeding,Minor,1
+1032,A0746,2024-02-16,21:53,Chennai,Tamil Nadu,Fog,Highway,Truck,Low Visibility,Minor,2
+1033,A0977,2024-02-28,02:27,Pune,Maharashtra,Rain,City Road,Truck,Brake Failure,Minor,1
+1034,A0739,2024-06-04,07:59,Chennai,Tamil Nadu,Rain,Highway,Auto,Over-speeding,Serious,2
+1035,A0856,2024-05-30,04:33,Hyderabad,Telangana,Rain,City Road,Bike,Low Visibility,Serious,3
+1036,A0891,2024-04-10,05:18,Pune,Maharashtra,Fog,Highway,Car,Low Visibility,Serious,3
+1037,A0970,2024-01-09,19:49,Bangalore,Karnataka,Clear,Highway,Auto,Unknown,Serious,3
+1038,A0073,2024-02-21,21:28,Chennai,Tamil Nadu,Fog,City Road,Auto,Slippery Road,Minor,2
+1039,A0450,2024-02-27,12:23,Delhi,Delhi,Clear,Highway,Car,Low Visibility,Minor,1
+1040,A0479,2024-06-19,05:56,Delhi,Delhi,Rain,Highway,Auto,Slippery Road,Minor,1
+1041,A0591,2024-04-23,03:47,Bangalore,Karnataka,Rain,Highway,Car,Brake Failure,Serious,3
+1042,A0502,2024-05-09,15:28,Chennai,Tamil Nadu,Rain,Highway,Car,Distraction,Serious,3
+1043,A0751,2024-03-12,16:52,Mumbai,Maharashtra,Fog,City Road,Truck,Low Visibility,Serious,5
+1044,A0282,2024-03-29,21:07,Hyderabad,Telangana,Fog,Highway,Bike,Slippery Road,Minor,1
+1045,A0325,2024-01-16,06:47,Chennai,Tamil Nadu,Fog,City Road,Truck,Over-speeding,Minor,2
+1046,A0228,2024-01-13,06:45,Delhi,Delhi,Clear,City Road,Auto,Drunk Driving,Serious,5
+1047,A0713,2024-06-02,04:26,Bangalore,Karnataka,Fog,Unknown,Auto,Distraction,Minor,1
+1048,A0687,2024-01-13,20:56,Hyderabad,Telangana,Clear,City Road,Car,Drunk Driving,Serious,4
+1049,A0029,2024-01-08,23:34,Bangalore,Karnataka,Rain,Highway,Truck,Brake Failure,Minor,2

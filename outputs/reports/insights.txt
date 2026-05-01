@@ -1,0 +1,64 @@
+Road Accident Analysis Insights
+
+1. Data cleaning notebook findings:
+- The raw dataset started with 1,050 rows and 11 columns.
+- Missing values were present in Weather (55), Road_Type (51), Vehicle_Type (53), and Cause (54).
+- The notebook filled missing Weather and Vehicle_Type values with the mode, replaced missing Road_Type with "Unknown", and replaced missing Cause with "Unknown".
+- 50 duplicate rows were removed, leaving 1,000 cleaned accident records.
+- The Date column was converted to datetime before saving the cleaned dataset.
+
+2. Overall accident and casualty pattern:
+- The cleaned dataset contains 1,000 accidents and 2,087 total casualties.
+- Average casualties per accident are 2.087, with values ranging from 1 to 5.
+- Based on the notebook's casualty-level logic, 608 accidents fall in the Medium category and 392 in the Low category.
+
+3. Geographic insights:
+- Maharashtra recorded the highest number of accidents: 284 cases (28.4% of all accidents).
+- Maharashtra also had the highest total casualties: 564 (27.0% of all casualties).
+- Delhi is the most accident-prone city with 167 accidents and also the highest city-level casualties at 358.
+- Kolkata (308 casualties) and Chennai (299 casualties) are the next highest-burden cities.
+- Hyderabad has the fewest accidents among the listed cities (121), but still contributes 261 casualties.
+
+4. Severity insights:
+- Minor accidents are the most common: 595 cases (59.5%).
+- Serious accidents account for 287 cases, and fatal accidents account for 118 cases.
+- Minor accidents contribute the highest total casualties (888) because of their large volume.
+- Fatal accidents are fewer in number, but they have the highest average casualties per accident (about 3.10), followed by serious accidents (about 2.90).
+
+5. Weather insights:
+- Rain is the riskiest weather condition in this dataset, with 370 accidents and 777 casualties.
+- Rain alone contributes about 37% of all recorded accidents and about 37% of all casualties.
+- Clear and fog conditions are close to each other in both accident count and casualty burden, so rain stands out as the main weather-related hotspot.
+
+6. Road-type insights:
+- Highway accidents (481) are slightly more frequent than City Road accidents (469).
+- Highway casualties (999) are also slightly higher than City Road casualties (985).
+- This suggests both highways and city roads carry almost equal overall burden, with highways only marginally worse.
+
+7. Vehicle-type insights:
+- Cars are involved in the most accidents: 309 cases.
+- Cars also cause the highest total casualties: 692, which is about one-third of all casualties.
+- Cars have the highest average casualties per accident (about 2.24), making them the most impactful vehicle category in this analysis.
+- Trucks are the second-largest contributor to casualties with 496.
+
+8. Cause-based insights:
+- Slippery Road is the most frequent accident cause: 184 cases.
+- Slippery Road also leads in casualty burden with 415 casualties.
+- Distraction is the second most frequent cause (180 cases) and the second-highest casualty contributor (359).
+- Drunk Driving remains a major concern with 152 accidents and 324 casualties.
+
+9. Combined risk insights:
+- The worst weather and road combination is Rain + Highway, with 387 casualties.
+- The next highest combinations are Rain + City Road (348), Clear + Highway (344), and Fog + City Road (334).
+- This shows that rainfall increases road risk strongly, especially on highways.
+
+10. Time trend insights:
+- Monthly casualties peak in May (405) and January (399).
+- April (370) and March (350) are also high-burden months.
+- February has the lowest casualty total (271), followed by June (292).
+- The accident burden is therefore strongest in the early and middle part of the year covered by the notebook.
+
+11. Additional chart-level observations:
+- Delhi has the highest minor-casualty burden, while Kolkata shows the highest fatal-casualty total among cities.
+- Chennai and Delhi stand out in serious-casualty totals.
+- The visualizations confirm that the accident problem is concentrated around a few repeating patterns: Maharashtra/Delhi geography, rainy conditions, highways, cars, and slippery-road/distraction-related causes.
